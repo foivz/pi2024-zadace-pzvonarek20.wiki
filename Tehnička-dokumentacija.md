@@ -64,6 +64,8 @@ U ovome dijelu prikazane su definicije, akronimi i skraćenice koje se javljaju 
 * Cyber napadi - pokušaji izmjene svojstva računala na nedopušten način,
 * fz_z01 - prikaz oznake za prvi funkcionalni zahtjev koji se odnosi na zaposlenike tvrtke,
 * fz_k01 - prikaz oznake za prvi funkcionalni zahtjev koji se odnosi na korisnike programskog rješenja.
+* Wireframe - prikaz skice zaslona programskog rješenja.
+* Smartdraw - naziv aplikacije za izradu skice zaslona.
 
 ### Reference
 
