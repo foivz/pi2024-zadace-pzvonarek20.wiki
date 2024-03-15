@@ -6,6 +6,6 @@ Svrha “Software Requirements Specification” dokumenta je definirati i opisat
 
 SRS dokument namijenjen je timu programskih inženjera koji će putem definiranih smjernica razvijati programsko rješenje, kao i svim drugim dionicima koji će upotrebljavati kreirano programsko rješenje. Drugi dionici koji bi trebali čitati i razumjeti SRS dokument su:
 
-1. Korisnici sustava,
-2. Menadžeri projekta,
-3. Dionici tvrtke “Gradski autobusi Varaždin”.
+1. 1. Korisnici sustava,
+1. 2. Menadžeri projekta,
+1. 3. Dionici tvrtke “Gradski autobusi Varaždin”.
