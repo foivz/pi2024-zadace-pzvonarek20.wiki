@@ -105,9 +105,9 @@ Programsko rješenje “e-Bus” ključan je element provedbe digitalizacije pos
 
 Samim time, programsko rješenje “e-Bus” upotrebljavat će određene vanjske sustave kako bi se postigla željena funkcionalnost samog sustava. Programsko rješenje “e-Bus” sastojat će se od sljedećih vanjskih sustava : 
 
-Baza podataka,
-Vanjski servisi i API-ji,
-Hardver i komunikacijske tehnologije.
+1. Baza podataka,
+1. Vanjski servisi i API-ji,
+1. Hardver i komunikacijske tehnologije.
 
 Programsko rješenje “e-Bus” koristit će relacijsku bazu podataka koja će se koristiti za pohranu informacija o voznom parku, stanicama, linijama i voznom redu. Za praćenje lokacije autobusa (ovisno o prijeđenoj stanici), te ažuriranje informacija o voznom redu (vrijeme čekanja), samo programsko rješenje koristit će vanjske servise i API-je (MireoFleet, Cloud Nadzor ili Raptor fleet). Navedeni servisi pružaju GPS sustav za praćenje lokacije autobusa u stvarnome vremenu, te povećanje efikasnosti samog voznog parka. Komunikacija između kupljene karte s čitačem karata (fizički uređaj) koji će se nalaziti na ulazu svakoga autobusa bit će omogućena putem QR code tehnologije. Također, prodaja samih karata putem kioska, uz gotovinsko plaćanje sadrži i kartično plaćanje. Kako bi se što efikasnije i sigurnije provelo kartično plaćanje, koristit će se određeni “payment gateway” sustavi kao što su : PayPal, CorvusPay ili WSpay.
 
@@ -233,3 +233,95 @@ Održavanje kvalitete podataka također je jedan od bitnijih elemenata kako bi s
 Skalabilnost sustava također je važan element, zbog toga što je potrebno osigurati da sustav bude skalabilan ovisno o rastućem broju putnika. Samim time programsko rješenje mora biti sposoban nositi se s porastom putnika koji koriste uslugu prijevoza.
 
 Samo programsko rješenje zahtjeva redovita ažuriranja kako bi se osigurala funkcionalnost, sigurnost podataka, te sukladnost s novim tehnologijama ili propisanim zakonskim regulativama.
+
+## Funkcionalni zahtjevi
+
+Funkcionalni zahtjevi potrebni su kako bi se definirale ključne funkcionalnosti programskog rješenja “e-Bus” koji se koristi za upravljanje gradskim prijevozom putnika. Funkcionalni zahtjevi za provedbu programskog rješenja su sljedeći : 
+
+Identifikator| fz_z01
+-|-
+Zahtjev| Sustav će omogućiti definiranje vozila voznog parka poduzeća s ograničenjem da korisnici (zaposlenici) s odgovarajućim ovlastima mogu mijenjati podatke o vozilu.
+Obrazloženje| Definirana funkcionalnost omogućuje digitalno upravljanje i praćenje vozila voznoga parka, čime se povećava efikasnost organizacije parka, te pravilno raspoređivanje vozila na linijama. 
+Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, te uređivanja informacija o vozilima koji su dio voznoga parka putem korisničkog sučelja programskog rješenja (sustava).
+Prioritet [1-5]| 1
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+Identifikator| fz_z02
+-|-
+Zahtjev| Sustav će omogućiti definiranje autobusnih stanica uz ograničenje da samo ovlašteni korisnici (zaposlenici) mogu dodavati, mijenjati ili brisati podatke.
+Obrazloženje| Određivanje lokacija autobusnih stanica putem programskog rješenja “e-Bus” omogućava bolje i jednostavnije praćenje lokacija, samu organizaciju, te njihovo označavanje. Samim time putnicima se olakšava pronalaženje potrebnih stanica, te pruža potrebne i točne informacije pomoću kojih bi jednostavnije donosili odluke.
+Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, te izmjene autobusnih stanica unutar sustava “e-Bus” od strane zaposlenika. 
+Prioritet [1-5]| 1
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+Identifikator| fz_z03
+-|-
+Zahtjev| Sustav će omogućiti određivanje voznih linija i voznih redova uz ograničenje da samo ovlašteni korisnici (zaposlenici) mogu dodavati, mijenjati ili brisati podatke. Vozni red također mora biti ažuriran, te prilagodljiv promjenama.
+Obrazloženje| Određivanje voznih linija i voznih redova putem programskog rješenja “e-Bus” omogućava efikasno planiranje autobusnih ruta, čime se postiže i određena razina organizacije. Samim time osigurava se točnije vrijeme dolaska autobusa na stanice, čime se postiže efikasnije upravljanje putničkim prijevozom.
+Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, te izmjene podataka vezanih uz određivanje voznih linija i voznih redova.
+Prioritet [1-5]| 1
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+Identifikator| fz_z04
+-|-
+Zahtjev| Sustav će omogućiti praćenje trenutne lokacije svakog autobusa u realnom vremenu, uz ograničenje da će sama lokacija biti prikazana na temelju posljednje pređene stanice.
+Obrazloženje| Određivanje trenutne lokacije autobusa uveliko pomaže zaposlenicima tvrtke praćenje i upravljanje vozilima koji su sastavni dio voznoga parka. Također sama funkcionalnost upotpunit će sigurnosne i logističke potrebe tvrtke.
+Način provjere| Provesti provjeru preciznosti određivanja lokacije autobusa na karti pomoću korisničkog sučelja.
+Prioritet [1-5]| 1
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument)
+
+Identifikator| fz_z05
+-|-
+Zahtjev| Sustav će omogućiti strukturirani ispis svih informacija o voznom parku, autobusnim stanicama, voznim linijama i voznim redovima, zajedno sa ostalim informacijama, uz ograničenje da generirani izvještaji moraju biti lako razumljivi, te pregledni. 
+Obrazloženje| Programskim rješenjem “e-Bus” potrebno je omogućiti strukturirani ispis informacija. Time se omogućuje jasno i sustavno prikazivanje informacija poslovnih procesa kako bi se olakšalo daljnje planiranje i upravljanje samim sustavom prijevoza. 
+Način provjere| Potrebno je provesti provjeru funkcionalnosti generiranja strukturiranog zapisa informacija o definiranom voznom parku, autobusnim stanicama, linijama, te aktivnim voznim redovima.
+Prioritet [1-5]| 2
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+Identifikator| fz_z06
+-|-
+Zahtjev| Sustav će omogućiti praćenje trenutnog broja putnika u autobusu, uz ograničenje da je potrebno osigurati i sustav pomoću kojega će se i broj putnika smanjivati prilikom izlaska iz autobusa.
+Obrazloženje| Programsko rješenje “e-Bus” treba omogućiti prikupljanje povratnih informacija u obliku broja putnika koji koriste uslugu prijevoza. Samim time potrebno je osigurati i način prilikom kojega se broj putnika smanjuje prilikom izlaska iz autobusa. Praćenjem broja putnika može se osigurati kontinuirano i efikasno poboljšanje pružane usluge, te osigurati potrebe korisnika.
+Način provjere| Provjeriti funkcionalnost, odnosno točnost prikaza korisnika (putnika) koji koriste usluge prijevoza. Također je potrebno detaljnije testirati sustav, pomoću kojega će se pratiti silazak putnika iz autobusa. 
+Prioritet [1-5]| 2
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+Identifikator| fz_k01
+-|-
+Zahtjev| Sustav će omogućiti jasan prikaz autobusnih linija, te aktivnih voznih redova uz ograničenje da sve prikazane informacije putem kioska moraju biti ažurirane i točne.
+Obrazloženje| Točan i jasan prikaz autobusnih linija i aktivnih voznih redova omogućuje korisnicima jasan uvid u potrebne informacije, čime se olakšavanja planiranje, te sam proces donošenja odluka od strane korisnika. Prikaz informacija mora biti što jednostavniji i jasniji, kako bi se smanjilo vrijeme kupnje karata od strane korisnika.
+Način provjere| Provjeriti funkcionalnost prikaza svih autobusnih linija, s aktivnim voznim redovima putem korisničkog sučelja. Također je potrebno provjeriti točnost informacija, te jesu li ažurirane sukladno definiranim zahtjevima.
+Prioritet [1-5]| 1
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+Identifikator| fz_k02
+-|-
+Zahtjev| Sustav će omogućiti praćenje i prikaz vremena do sljedećeg autobusa uz ograničenje da će se vrijeme izračunavati ovisno o udaljenosti posljednje prijeđene stanice od strane vozila
+Obrazloženje| Točan prikaz vremena koje je potrebno da sljedeći autobus dođe na definiranu stanicu pruža korisnicima jasan uvid u trenutnu situaciju, čime se pospješuje, te olakšava proces donošenja odluka od strane korisnika programskog rješenja, odnosno gradskog prijevoza. 
+Način provjere| Potrebno je provjeriti funkcionalnost prikaza vremena do sljedećeg autobusa putem korisničkog sučelja. Samim time potrebno je provjeriti točnost, te preciznost određivanja vremena.
+Prioritet [1-5]| 2
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument.
+
+Identifikator| fz_k03
+-|-
+Zahtjev| Sustav će omogućiti prikaz dodatnih informacija za putnike, s fokusom na umirovljenike uz ograničenje da se potrebne informacije moraju biti prilagođene ograničenom prostoru samih kioska
+Obrazloženje| Samim fokusom na umirovljenike, stvara se potreba za posebnim pristupom prikaza dodatnog sadržaja. Zbog ograničenja prostora za prikaz potrebnih informacija (kioska), potrebno je odabrati, te oblikovati samo najvažnije informacije čime se pruža jasan pogled ovisno o potrebama korisnika.
+Način provjere| Potrebno je provjeriti način prikaza svih informacija putem korisničkog sučelja. Također je potrebno provjeriti samu točnost navedenih informacija, te usklađenost s potrebama umirovljenika
+Prioritet [1-5]| 1
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+Identifikator| fz_k04
+-|-
+Zahtjev| Sustav će omogućiti kupnju karata putem postavljenih kioska uz ograničenje koje obuhvaća kapacitet (količinu) prodajnih karata
+Obrazloženje| Sustav omogućava putnicima kupnju karata putem postavljenih kioska na autobusnim stanicama. Samim time se poboljšava iskustvo korisnika, ubrzao proces ukrcavanja, te smanjilo vrijeme čekanja. Potrebno je osigurati da kiosci imaju dovoljan kapacitet karata kako bi se osiguralo zadovoljstvo korisnika.
+Način provjere| Potrebno je provjeriti funkcionalnost, odnosno mogućnost kupnje karata putem kioska. Samim time potrebno je provjeriti funkcionalnost sustava prilikom unosa potrebnih informacija od strane korisnika, te točnost prikaza informacija, zajedno sa definiranom cijenom ovisno o udaljenosti.
+Prioritet [1-5]| 1
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+Identifikator| fz_k05
+-|-
+Zahtjev| Sustav treba omogućiti očitavanje kupljenih karata prilikom ulaska u autobus putem čitača, uz ograničenje da je kupljenu kartu moguće očitati samo jednom.
+Obrazloženje| Provedbom funkcije za očitavanje kupljenih karata od strane korisnika prilikom ulaska u autobus putem postavljenog čitača koji se nalazi na ulazu ima za cilj unaprijediti proces kontrole kupljenih karata, te osigurati veću točnost prilikom izračuna evidencije putnika. Ovom funkcijom omogućuje se brz i praktičniji način ulaska korisnika u autobus.
+Način provjere| Potrebno je provjeriti funkcionalnost čitača koji je zadužen za očitavanje kupljenih karata. Samim time potrebno je provjeriti ispravnost, točnost rada samog sustava, te da li sustav prati definirano ograničenje.
+Prioritet [1-5]| 1
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
