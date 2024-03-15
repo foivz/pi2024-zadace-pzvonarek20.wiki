@@ -69,7 +69,21 @@ U ovome dijelu prikazane su definicije, akronimi i skraćenice koje se javljaju 
 
 ### Reference
 
-/
+Svi korišteni dokumenti, web stranice, standardi i druge specifikacije koji se koriste unutar SRS dokumenta, referencirani su definiranim stilom. Same reference moguće je vidjeti ispod: 
+
+International Business Machines [IBM] (bez dat.). What is an application programming interface (API)?. Preuzeto 15.03.2024. s https://www.ibm.com/topics/api
+
+MireoFleet [MF] (2024.). Sustav za GPS praćenje vozila i radnih strojeva. Preuzeto 13.03.2024. s https://www.mireofleet.com/
+
+Hayes, A. (2024). Quick Response (QR) Code: Definition and How QR Codes Work. Preuzeto 14.03.2024. s 
+https://www.investopedia.com/terms/q/quick-response-qr-code.asp
+
+Hrvatski Telekom [HT] (2024.). Sigurna naplata karticama u vašoj e-trgovini. Preuzeto 15.03.2024. s 
+https://www.hrvatskitelekom.hr/poslovni/ict/payway?gad_source=1&gclid=CjwKCAjw48-vBhBbEiwAzqrZVN8WWffYs70Wl5JLIeeImyLCBOxDcEpL5pf-UlEB05sUtwfeAI8e5BoCSxsQAvD_BwE
+
+Vlada Republike Hrvatske [VRH] (2024.). Opća uredba o zaštiti podataka (GDPR). Preuzeto 15.03.2024. s https://gov.hr/hr/sto-je-opca-uredba-o-zastiti-podataka-eng-general-data-protection-regulation-gdpr/1868?lang=hr
+
+MockFlow [MF] (2024.). Super easy wireframing tool. Preuzeto 15.03.2024. s https://mockflow.com/ 
 
 ### Struktura dokumenta
 
@@ -453,3 +467,12 @@ Samo korisničko sučelje programskog rješenja treba podržavati više različi
 
 ## Skice zaslona
 
+Uzimajući u obzir sve prikupljene zahtjeve, dizajn programskog rješenja treba biti usmjeren na pružanje jednostavnog i prilagođenog korisničkog sučelja. Korisničko sučelje uveliko utječe na efikasnost, te razumijevanje prikazanih informacija korisnicima tijekom korištenja samog programskog rješenja “e-Bus”, te samim time potrebno je definirati određene smjernice koje će se koristiti tijekom same izrade korisničkog sučelja programskog rješenja. Na sljedećim slikama ispod, moguće je vidjeti određene primjere, odnosno prikaze skica zaslona (wireframe) kako bi se na vizualan način predočilo koje funkcionalnosti programsko rješenje mora sadržavati. Same skice zaslona kreirane su s pomoću  “MockFlow aplikacije”. 
+
+Na slici ispod (slika 1.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika prilikom provođenja poslovnih procesa. 
+
+![Wireframe zaposlenika](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/0fa28abd-db0b-4c17-9bd6-34821e42b90c)
+
+Na sljedećoj slici (slika 2.) nalazi se prikaz, odnosno korisničko sučelje programskog rješenja “e-Bus” kojeg će upotrebljavati korisnici gradskog prijevoza. Samo korisničko sučelje nalazit će se na postavljenom kiosku. Zbog fizičkih ograničenja postavljena od strane kioska, informacije moraju biti jednostavno strukturirane, te samo korisničko sučelje mora biti jednostavno dizajnirano kako bi se povećala efikasnost uporabe od strane korisnika. 
+
+![Wireframe korisnika](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/107dbeb2-1b81-4e56-a306-4217baa639d1)
