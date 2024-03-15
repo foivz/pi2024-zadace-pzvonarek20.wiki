@@ -9,8 +9,8 @@ Svrha “Software Requirements Specification” dokumenta je definirati i opisat
 SRS dokument namijenjen je timu programskih inženjera koji će putem definiranih smjernica razvijati programsko rješenje, kao i svim drugim dionicima koji će upotrebljavati kreirano programsko rješenje. Drugi dionici koji bi trebali čitati i razumjeti SRS dokument su:
 
 1. Korisnici sustava,
-2. Menadžeri projekta,
-3. Dionici tvrtke “Gradski autobusi Varaždin”.
+1. Menadžeri projekta,
+1. Dionici tvrtke “Gradski autobusi Varaždin”.
 
 ### Opseg specifikacije
 
@@ -24,29 +24,46 @@ Programsko rješenje “e-Bus” je potpuno novo rješenje, koje će u velikoj v
 Funkcionalnost programskog rješenja bit će podijeljena na dva dijela : funkcionalnosti vezane uz zaposlenike i funkcionalnosti koji su vezani uz korisnike programskog rješenja. Funkcionalnosti vezane uz zaposlenike su sljedeće : 
 
 1. Definirane i uređivanje voznog parka,
-2. Definiranje i uređivanje autobusnih stanica,
-3. Definirane i uređivanje voznih linija,
-4. Definiranje i uređivanje voznih redova,
-5. Prikaz trenutne pozicije vozila (na razini stanice),
-6. Strukturirani ispis potrebnih informacija,
-7. Praćenje broja putnika u autobusu.
+1. Definiranje i uređivanje autobusnih stanica,
+1. Definirane i uređivanje voznih linija,
+1. Definiranje i uređivanje voznih redova,
+1. Prikaz trenutne pozicije vozila (na razini stanice),
+1. Strukturirani ispis potrebnih informacija,
+1. Praćenje broja putnika u autobusu.
 
 Funkcionalnosti vezane uz korisnike programskog rješenja “e-Bus” su sljedeće : 
 
 1. Jasniji prikaz voznih linija,
-2. Praćenje, odnosno prikaz vremena do dolaska sljedećeg autobusa,
-3. Prikaz dodatnih / detaljnijih informacija vezanih uz linije (fokus na umirovljenicima),
-4. Mogućnost kupnje karte putem kioska na autobusnoj stanici, 
-5. Automatizirano očitavanje karata prilikom ulaska u bus.
+1. Praćenje, odnosno prikaz vremena do dolaska sljedećeg autobusa,
+1. Prikaz dodatnih / detaljnijih informacija vezanih uz linije (fokus na umirovljenicima),
+1. Mogućnost kupnje karte putem kioska na autobusnoj stanici, 
+1. Automatizirano očitavanje karata prilikom ulaska u bus.
 
 Programsko rješenje “e-Bus” neće omogućiti izvršavanje sljedećih aktivnosti : 
 
-1. Praćenje demografije putnika,
+1. Praćenje demografije putnika.
 
 Provedbom navedenog programskog rješenja očekujemo da će programsko rješenje donijeti sljedeće:
 
 1. Povećanje učinkovitosti i točnosti poslovnih procesa,
-2. Poboljšano iskustvo putnika,
-3. Smanjenje vremena potrebnog za kupnju karata
-4. Smanjenje vremena potrebnog za ukrcavanje putnika,
-5. Bolje praćenje i upravljanje voznim linijama.
+1. Poboljšano iskustvo putnika,
+1. Smanjenje vremena potrebnog za kupnju karata
+1. Smanjenje vremena potrebnog za ukrcavanje putnika,
+1. Bolje praćenje i upravljanje voznim linijama.
+
+### Definicije, akrnomi i skraćenice
+
+U ovome dijelu prikazane su definicije, akronimi i skraćenice koje se javljaju unutar SRS dokumenta. Uz njihov popis, također je moguće vidjeti i njihov značaj. Definicije, akronimi i skraćenice koje se javljaju unutar SRS dokumenta su sljedeći :
+
+* e-Bus - naziv programskog rješenja za digitalizaciju poslovanja,
+* API - programsko sučelje za aplikacije (application programming interface), koristi se za strukturirani prijenos podataka između softverskih aplikacija,
+* GPS - globalni položajni sustav (Global Positioning System) je satelitski radio navigacijski sustav za određivanje položaja na Zemlji,
+* QR Code - dvodimenzionalni kod (Quick Response), tip je matričnog bar-koda koji omogućava brzu čitljivost i pohranu velike količine podataka,
+* Payment gateway - sustav sigurne online autorizacije i naplate kreditnih i debitnih kartica,
+* GDPR - opća uredba o zaštiti podataka (General Data Protection Regulation), regulira zaštitu podataka i privatnost osoba unutar Europske unije,
+* Cyber napadi - pokušaji izmjene svojstva računala na nedopušten način,
+* fz_z01 - prikaz oznake za prvi funkcionalni zahtjev koji se odnosi na zaposlenike tvrtke,
+* fz_k01 - prikaz oznake za prvi funkcionalni zahtjev koji se odnosi na korisnike programskog rješenja.
+
+
+
