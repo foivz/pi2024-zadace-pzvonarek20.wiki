@@ -11,3 +11,42 @@ SRS dokument namijenjen je timu programskih inženjera koji će putem definirani
 1. Korisnici sustava,
 2. Menadžeri projekta,
 3. Dionici tvrtke “Gradski autobusi Varaždin”.
+
+### Opseg specifikacije
+
+Sama problemska domena kojom se rješenje bavi opisuje digitalnu platformu (programsko rješenje) koja bi zamijenila postojeće papirnate sustave unutar poslovanja, koji se koristi za praćenje i vođenje evidencije vezane uz vozila, stranica, te samog voznog reda. Samo programsko rješenje namijenjeno je unapređenju poslovnih procesa tvrtke “Gradski autobusi Varaždin”, u obliku provođenja navedene digitalizacije. Samo programsko rješenje omogućit će zaposlenicima digitalizaciju poslovnih procesa.
+
+Programsko rješenje upotrebljavat će se unutar navedene tvrtke “Gradski autobusi Varaždin” od strane zaposlenika tvrtke koji su zaduženi za provođenje definiranih poslovnih procesa kao što su : praćenje gradskog prijevoza, planiranje i upravljanje. Programsko rješenje također će se sastojati i od korisničkog sučelja koje će omogućiti korisnicima programskog rješenja pristup potrebnim informacijama, te definiranim uputstvima. 
+
+Buduće programsko rješenje nazivat će se “e-Bus”. Naziv je odabran kako bi se naglasila provedena digitalizacija na temelju postojećih poslovnih procesa.
+
+Programsko rješenje “e-Bus” je potpuno novo rješenje, koje će u velikoj većini zamijeniti papirnate sustave vođenja poslovanja, te definiranih poslovnih procesa.
+Funkcionalnost programskog rješenja bit će podijeljena na dva dijela : funkcionalnosti vezane uz zaposlenike i funkcionalnosti koji su vezani uz korisnike programskog rješenja. Funkcionalnosti vezane uz zaposlenike su sljedeće : 
+
+1. Definirane i uređivanje voznog parka,
+2. Definiranje i uređivanje autobusnih stanica,
+3. Definirane i uređivanje voznih linija,
+4. Definiranje i uređivanje voznih redova,
+5. Prikaz trenutne pozicije vozila (na razini stanice),
+6. Strukturirani ispis potrebnih informacija,
+7. Praćenje broja putnika u autobusu.
+
+Funkcionalnosti vezane uz korisnike programskog rješenja “e-Bus” su sljedeće : 
+
+1. Jasniji prikaz voznih linija,
+2. Praćenje, odnosno prikaz vremena do dolaska sljedećeg autobusa,
+3. Prikaz dodatnih / detaljnijih informacija vezanih uz linije (fokus na umirovljenicima),
+4. Mogućnost kupnje karte putem kioska na autobusnoj stanici, 
+5. Automatizirano očitavanje karata prilikom ulaska u bus.
+
+Programsko rješenje “e-Bus” neće omogućiti izvršavanje sljedećih aktivnosti : 
+
+1. Praćenje demografije putnika,
+
+Provedbom navedenog programskog rješenja očekujemo da će programsko rješenje donijeti sljedeće:
+
+1. Povećanje učinkovitosti i točnosti poslovnih procesa,
+2. Poboljšano iskustvo putnika,
+3. Smanjenje vremena potrebnog za kupnju karata
+4. Smanjenje vremena potrebnog za ukrcavanje putnika,
+5. Bolje praćenje i upravljanje voznim linijama.
