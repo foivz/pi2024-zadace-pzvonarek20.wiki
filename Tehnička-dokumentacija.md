@@ -71,19 +71,19 @@ U ovome dijelu prikazane su definicije, akronimi i skraćenice koje se javljaju 
 
 Svi korišteni dokumenti, web stranice, standardi i druge specifikacije koji se koriste unutar SRS dokumenta, referencirani su definiranim stilom. Same reference moguće je vidjeti ispod: 
 
-International Business Machines [IBM] (bez dat.). What is an application programming interface (API)?. Preuzeto 15.03.2024. s https://www.ibm.com/topics/api
+* International Business Machines [IBM] (bez dat.). What is an application programming interface (API)?. Preuzeto 15.03.2024. s https://www.ibm.com/topics/api
 
-MireoFleet [MF] (2024.). Sustav za GPS praćenje vozila i radnih strojeva. Preuzeto 13.03.2024. s https://www.mireofleet.com/
+* MireoFleet [MF] (2024.). Sustav za GPS praćenje vozila i radnih strojeva. Preuzeto 13.03.2024. s https://www.mireofleet.com/
 
-Hayes, A. (2024). Quick Response (QR) Code: Definition and How QR Codes Work. Preuzeto 14.03.2024. s 
-https://www.investopedia.com/terms/q/quick-response-qr-code.asp
+* Hayes, A. (2024). Quick Response (QR) Code: Definition and How QR Codes Work. Preuzeto 14.03.2024. s 
+* https://www.investopedia.com/terms/q/quick-response-qr-code.asp
 
-Hrvatski Telekom [HT] (2024.). Sigurna naplata karticama u vašoj e-trgovini. Preuzeto 15.03.2024. s 
-https://www.hrvatskitelekom.hr/poslovni/ict/payway?gad_source=1&gclid=CjwKCAjw48-vBhBbEiwAzqrZVN8WWffYs70Wl5JLIeeImyLCBOxDcEpL5pf-UlEB05sUtwfeAI8e5BoCSxsQAvD_BwE
+* Hrvatski Telekom [HT] (2024.). Sigurna naplata karticama u vašoj e-trgovini. Preuzeto 15.03.2024. s 
+* https://www.hrvatskitelekom.hr/poslovni/ict/payway?gad_source=1&gclid=CjwKCAjw48-vBhBbEiwAzqrZVN8WWffYs70Wl5JLIeeImyLCBOxDcEpL5pf-UlEB05sUtwfeAI8e5BoCSxsQAvD_BwE
 
-Vlada Republike Hrvatske [VRH] (2024.). Opća uredba o zaštiti podataka (GDPR). Preuzeto 15.03.2024. s https://gov.hr/hr/sto-je-opca-uredba-o-zastiti-podataka-eng-general-data-protection-regulation-gdpr/1868?lang=hr
+* Vlada Republike Hrvatske [VRH] (2024.). Opća uredba o zaštiti podataka (GDPR). Preuzeto 15.03.2024. s https://gov.hr/hr/sto-je-opca-uredba-o-zastiti-podataka-eng-general-data-protection-regulation-gdpr/1868?lang=hr
 
-MockFlow [MF] (2024.). Super easy wireframing tool. Preuzeto 15.03.2024. s https://mockflow.com/ 
+* MockFlow [MF] (2024.). Super easy wireframing tool. Preuzeto 15.03.2024. s https://mockflow.com/ 
 
 ### Struktura dokumenta
 
@@ -257,7 +257,7 @@ Funkcionalni zahtjevi potrebni su kako bi se definirale ključne funkcionalnosti
 Identifikator| fz_z01
 -|-
 Zahtjev| Sustav će omogućiti definiranje vozila voznog parka poduzeća s ograničenjem da korisnici (zaposlenici) s odgovarajućim ovlastima mogu mijenjati podatke o vozilu.
-Obrazloženje| Definirana funkcionalnost omogućuje digitalno upravljanje i praćenje vozila voznoga parka, čime se povećava efikasnost organizacije parka, te pravilno raspoređivanje vozila na linijama. 
+Obrazloženje| Definirana funkcionalnost omogućuje digitalno upravljanje i praćenje vozila voznoga parka, čime se povećava efikasnost organizacije parka, te pravilno raspoređivanje vozila na linijama. Omogućuje se korisnicima unos potrebnih informacija vezanih uz vozni park, sa mogućnosti brisanja i mijenjanja istih putem definiranih polja za unos. Zaposlenici imaju uvid u popis svih vozila voznoga parka, sa njihovim dodatnim informacijama. Same informacije vezane uz vozni park pohranjivati će se unutar relacijske baze podataka, gdje će se putem programskog rješenja omogućiti njihova modifikacija. 
 Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, te uređivanja informacija o vozilima koji su dio voznoga parka putem korisničkog sučelja programskog rješenja (sustava).
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
@@ -265,7 +265,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 Identifikator| fz_z02
 -|-
 Zahtjev| Sustav će omogućiti definiranje autobusnih stanica uz ograničenje da samo ovlašteni korisnici (zaposlenici) mogu dodavati, mijenjati ili brisati podatke.
-Obrazloženje| Određivanje lokacija autobusnih stanica putem programskog rješenja “e-Bus” omogućava bolje i jednostavnije praćenje lokacija, samu organizaciju, te njihovo označavanje. Samim time putnicima se olakšava pronalaženje potrebnih stanica, te pruža potrebne i točne informacije pomoću kojih bi jednostavnije donosili odluke.
+Obrazloženje| Određivanje lokacija autobusnih stanica putem programskog rješenja “e-Bus” omogućava bolje i jednostavnije praćenje lokacija, samu organizaciju, te njihovo označavanje. Samim time putnicima se olakšava pronalaženje potrebnih stanica, te pruža potrebne i točne informacije pomoću kojih bi jednostavnije donosili odluke. Zaposlenicima se dodjeljuje mogućnost unosa, modifikacije i brisanje podataka koji su vezani uz određivanje autobusnih stanica. Unutar korisničkog sučelja nalaze se minimalna polja za unos kako bi se smanjio mogućnost nastanka grešaka. Zaposlenicima se pruža mogućnost prikaza svih autobusnih stanica.
 Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, te izmjene autobusnih stanica unutar sustava “e-Bus” od strane zaposlenika. 
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
@@ -273,7 +273,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 Identifikator| fz_z03
 -|-
 Zahtjev| Sustav će omogućiti određivanje voznih linija i voznih redova uz ograničenje da samo ovlašteni korisnici (zaposlenici) mogu dodavati, mijenjati ili brisati podatke. Vozni red također mora biti ažuriran, te prilagodljiv promjenama.
-Obrazloženje| Određivanje voznih linija i voznih redova putem programskog rješenja “e-Bus” omogućava efikasno planiranje autobusnih ruta, čime se postiže i određena razina organizacije. Samim time osigurava se točnije vrijeme dolaska autobusa na stanice, čime se postiže efikasnije upravljanje putničkim prijevozom.
+Obrazloženje| Određivanje voznih linija i voznih redova putem programskog rješenja “e-Bus” omogućava efikasno planiranje autobusnih ruta, čime se postiže i određena razina organizacije. Samim time osigurava se točnije vrijeme dolaska autobusa na stanice, čime se postiže efikasnije upravljanje putničkim prijevozom. Zaposlenicima se putem definiranih formi omogućuje unos, modifikacija, te brisanje podataka koji se pohranjuju unutar relacijske baze podataka. Zaposlenici u svakome trenutku mogu pristupiti pohranjenim informacijama.
 Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, te izmjene podataka vezanih uz određivanje voznih linija i voznih redova.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
@@ -281,7 +281,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 Identifikator| fz_z04
 -|-
 Zahtjev| Sustav će omogućiti praćenje trenutne lokacije svakog autobusa u realnom vremenu, uz ograničenje da će sama lokacija biti prikazana na temelju posljednje pređene stanice.
-Obrazloženje| Određivanje trenutne lokacije autobusa uveliko pomaže zaposlenicima tvrtke praćenje i upravljanje vozilima koji su sastavni dio voznoga parka. Također sama funkcionalnost upotpunit će sigurnosne i logističke potrebe tvrtke.
+Obrazloženje| Određivanje trenutne lokacije autobusa uveliko pomaže zaposlenicima tvrtke praćenje i upravljanje vozilima koji su dio voznoga parka. Također sama funkcionalnost upotpunit će sigurnosne i logističke potrebe tvrtke. Zaposlenici putem korisničkog sučelja imaju mogućnost prikaza prijeđenih autobusnih stanica, sa trenutnom lokacijom (posljednjom stanicom) gdje je autobus pristao. Samo praćenje odvija se putem odabranog API-a koji omogućuje prikupljanje i prosljeđivanje informacija, koje se kasnije pohranjuju unutar relacijske baze podataka. 
 Način provjere| Provesti provjeru preciznosti određivanja lokacije autobusa na karti pomoću korisničkog sučelja.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument)
@@ -289,7 +289,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument)
 Identifikator| fz_z05
 -|-
 Zahtjev| Sustav će omogućiti strukturirani ispis svih informacija o voznom parku, autobusnim stanicama, voznim linijama i voznim redovima, zajedno sa ostalim informacijama, uz ograničenje da generirani izvještaji moraju biti lako razumljivi, te pregledni. 
-Obrazloženje| Programskim rješenjem “e-Bus” potrebno je omogućiti strukturirani ispis informacija. Time se omogućuje jasno i sustavno prikazivanje informacija poslovnih procesa kako bi se olakšalo daljnje planiranje i upravljanje samim sustavom prijevoza. 
+Obrazloženje| Programskim rješenjem “e-Bus” potrebno je omogućiti strukturirani ispis informacija. Time se omogućuje jasno i sustavno prikazivanje informacija poslovnih procesa kako bi se olakšalo daljnje planiranje i upravljanje samim sustavom prijevoza. Sve prikupljene informacije pohranjuju se unutar relacijske baze podataka, kojima zaposlenici mogu pristupiti putem korisničkog sučelja. Na samome korisničkome sučelju nalazi se mogućnost ispisa prikupljenih informacija (ovisno o potrebi), gdje zaposlenik odabire koju vrstu podataka želi ispisati.
 Način provjere| Potrebno je provesti provjeru funkcionalnosti generiranja strukturiranog zapisa informacija o definiranom voznom parku, autobusnim stanicama, linijama, te aktivnim voznim redovima.
 Prioritet [1-5]| 2
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
@@ -297,15 +297,15 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 Identifikator| fz_z06
 -|-
 Zahtjev| Sustav će omogućiti praćenje trenutnog broja putnika u autobusu, uz ograničenje da je potrebno osigurati i sustav pomoću kojega će se i broj putnika smanjivati prilikom izlaska iz autobusa.
-Obrazloženje| Programsko rješenje “e-Bus” treba omogućiti prikupljanje povratnih informacija u obliku broja putnika koji koriste uslugu prijevoza. Samim time potrebno je osigurati i način prilikom kojega se broj putnika smanjuje prilikom izlaska iz autobusa. Praćenjem broja putnika može se osigurati kontinuirano i efikasno poboljšanje pružane usluge, te osigurati potrebe korisnika.
+Obrazloženje| Programsko rješenje “e-Bus” treba omogućiti prikupljanje povratnih informacija u obliku broja putnika koji koriste uslugu prijevoza. Samim time potrebno je osigurati i način prilikom kojega se broj putnika smanjuje prilikom izlaska iz autobusa. Praćenjem broja putnika može se osigurati kontinuirano i efikasno poboljšanje pružane usluge, te osigurati potrebe korisnika. Prilikom praćenja broja putnika, koristi se QR tehnologija za izdavanje karata. Korisnici prilikom ulaska u bus očitavaju svoje karte putem postavljenog čitača, te se time omogućuje praćenje broja putnika u autobusu. 
 Način provjere| Provjeriti funkcionalnost, odnosno točnost prikaza korisnika (putnika) koji koriste usluge prijevoza. Također je potrebno detaljnije testirati sustav, pomoću kojega će se pratiti silazak putnika iz autobusa. 
-Prioritet [1-5]| 2
+Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
 Identifikator| fz_k01
 -|-
 Zahtjev| Sustav će omogućiti jasan prikaz autobusnih linija, te aktivnih voznih redova uz ograničenje da sve prikazane informacije putem kioska moraju biti ažurirane i točne.
-Obrazloženje| Točan i jasan prikaz autobusnih linija i aktivnih voznih redova omogućuje korisnicima jasan uvid u potrebne informacije, čime se olakšavanja planiranje, te sam proces donošenja odluka od strane korisnika. Prikaz informacija mora biti što jednostavniji i jasniji, kako bi se smanjilo vrijeme kupnje karata od strane korisnika.
+Obrazloženje| Točan i jasan prikaz autobusnih linija i aktivnih voznih redova omogućuje korisnicima jasan uvid u potrebne informacije, čime se olakšavanja planiranje, te sam proces donošenja odluka od strane korisnika. Prikaz informacija mora biti što jednostavniji i jasniji, kako bi se smanjilo vrijeme kupnje karata od strane korisnika. Korisnici putem postavljenih kioska, mogu pristupiti korisničkom sučelju, unutar kojega postoje definirane mogućnosti. Jedna od mogućnosti je prikaz popisa aktivnih autobusnih linija, sa aktivnim voznim redom. Također se putem kioska prikazuje i posljednji autobus koji je prošao stanicom, te sljedeći koji će na stanicu pristići. 
 Način provjere| Provjeriti funkcionalnost prikaza svih autobusnih linija, s aktivnim voznim redovima putem korisničkog sučelja. Također je potrebno provjeriti točnost informacija, te jesu li ažurirane sukladno definiranim zahtjevima.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
@@ -313,7 +313,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 Identifikator| fz_k02
 -|-
 Zahtjev| Sustav će omogućiti praćenje i prikaz vremena do sljedećeg autobusa uz ograničenje da će se vrijeme izračunavati ovisno o udaljenosti posljednje prijeđene stanice od strane vozila
-Obrazloženje| Točan prikaz vremena koje je potrebno da sljedeći autobus dođe na definiranu stanicu pruža korisnicima jasan uvid u trenutnu situaciju, čime se pospješuje, te olakšava proces donošenja odluka od strane korisnika programskog rješenja, odnosno gradskog prijevoza. 
+Obrazloženje| Točan prikaz vremena koje je potrebno da sljedeći autobus dođe na definiranu stanicu pruža korisnicima jasan uvid u trenutnu situaciju, čime se pospješuje, te olakšava proces donošenja odluka od strane korisnika programskog rješenja, odnosno gradskog prijevoza. Samo praćenje vremena do slijedeć autobusa, definirano je putem korištenog API-ja koji se koristi kako bi se prikupile potrebne informacije. Informacije se pohranjuju u relacijsku bazu, te se samim time prikazuju putem korisničkog sučelja.
 Način provjere| Potrebno je provjeriti funkcionalnost prikaza vremena do sljedećeg autobusa putem korisničkog sučelja. Samim time potrebno je provjeriti točnost, te preciznost određivanja vremena.
 Prioritet [1-5]| 2
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument.
@@ -329,7 +329,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 Identifikator| fz_k04
 -|-
 Zahtjev| Sustav će omogućiti kupnju karata putem postavljenih kioska uz ograničenje koje obuhvaća kapacitet (količinu) prodajnih karata
-Obrazloženje| Sustav omogućava putnicima kupnju karata putem postavljenih kioska na autobusnim stanicama. Samim time se poboljšava iskustvo korisnika, ubrzao proces ukrcavanja, te smanjilo vrijeme čekanja. Potrebno je osigurati da kiosci imaju dovoljan kapacitet karata kako bi se osiguralo zadovoljstvo korisnika.
+Obrazloženje| Sustav omogućava putnicima kupnju karata putem postavljenih kioska na autobusnim stanicama. Samim time se poboljšava iskustvo korisnika, ubrzao proces ukrcavanja, te smanjilo vrijeme čekanja. Potrebno je osigurati da kiosci imaju dovoljan kapacitet karata kako bi se osiguralo zadovoljstvo korisnika. Također je potrebno osigurati kvalitetnu hardversku potporu. Korisnici prilikom kupnje karata unose potrebne informacije unutar forme, te se na osnovu unesenih informacija (odredišta) određuje cijena. Kupljena karta se koristi tijekom ulaska u autobus. 
 Način provjere| Potrebno je provjeriti funkcionalnost, odnosno mogućnost kupnje karata putem kioska. Samim time potrebno je provjeriti funkcionalnost sustava prilikom unosa potrebnih informacija od strane korisnika, te točnost prikaza informacija, zajedno sa definiranom cijenom ovisno o udaljenosti.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
@@ -341,6 +341,15 @@ Obrazloženje| Provedbom funkcije za očitavanje kupljenih karata od strane kori
 Način provjere| Potrebno je provjeriti funkcionalnost čitača koji je zadužen za očitavanje kupljenih karata. Samim time potrebno je provjeriti ispravnost, točnost rada samog sustava, te da li sustav prati definirano ograničenje.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+Određen broj funkcionalnosti koje su dostupne zaposlenicima, moguće je vidjeti na slici ispod (slika 1.). Slika prikazuje korisničko sučelje zaposlenika, putem kojeg se provode poslovni procesi.
+
+![Wireframe zaposlenika](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/c81146c3-56e6-4b71-aaf4-67cae1f6eaa1)
+
+Funkcionalnosti koje su dostupne korisnicima programskog rješenja korištenjem postavljenih kioska, moguće je vidjeti na slici ispod (slika 2.).
+
+![Wireframe korisnika](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/b82b8415-4135-4136-83dd-5e889f817162)
+
 
 ### Dinamika realizacija zahtjeva
 
