@@ -1,6 +1,8 @@
-# Analiza i specifikacija korisničkih zahtjeva
+# Specifikacija korisničkih zahtjeva
 
-## Svrha analize
+## Uvod
+
+### Svrha analize
 
 Svrha “Software Requirements Specification” dokumenta je definirati i opisati korisničke zahtjeve koji su potrebni za razvoj samog sustava upravljanja gradskim prijevozom putnika. Dokument također ima za cilj definirati i opisati sve funkcionalne i nefunkcionalne zahtjeve korisnika, koji će se uveliko koristiti tijekom razvoja programskog rješenja, kako bi sam razvoj programskog rješenja bio što uspješniji. 
 
