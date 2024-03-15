@@ -325,3 +325,129 @@ Obrazloženje| Provedbom funkcije za očitavanje kupljenih karata od strane kori
 Način provjere| Potrebno je provjeriti funkcionalnost čitača koji je zadužen za očitavanje kupljenih karata. Samim time potrebno je provjeriti ispravnost, točnost rada samog sustava, te da li sustav prati definirano ograničenje.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+### Dinamika realizacija zahtjeva
+
+Unutar prve inicijalne verzije softvera, realizirat će se većina navedenih korisničkih zahtjeva kako bi se osigurala potpuna funkcionalnost sustava, te poboljšala kvaliteta pružene usluge prijevoza putnika. Zbog ograničenih resursa, te moguće složenosti implementacije određenih sustava, neki zahtjevi mogu biti ostavljeni za buduće verzije programskog rješenja. Neki od zahtjeva koji mogu biti za buduće verzije su: 
+
+1. Sustav povratnih poruka,
+1. Mobilna aplikacija.
+
+Kako bi se kontinuirano pružilo poboljšanje usluge, potrebno je implementirati sustav povratnih poruka u budućim verzijama sustava s pomoću kojega će se prikupljati povratne informacije korisnika. 
+
+Razvojem mobilne aplikacije omogućilo bi putnicima praćenje voznih redova, te kupnju karata u stvarnome vremenu. Samim time, sustav bi omogućio praćenje lokacije autobusa putem aplikacije, te bi postojala mogućnost slanja obavijesti korisnicima.
+
+## Nefunkcionalni zahtjevi
+
+### Izgled softvera
+
+Kako bi se osigurala jednostavnost i potpunost prikaza informacija, potrebno je definirati zahtjeve za izgled programskog rješenja. Uzimajući u obzir sve prikupljene zahtjeve, dizajn programskog rješenja treba biti usmjeren na pružanje jednostavnog i prilagođenog korisničkog sučelja. Korisničko sučelje uveliko utječe na efikasnost, te razumijevanje prikazanih informacija korisnicima tijekom korištenja samog programskog rješenja “e-Bus”. Zahtjevi za izgled programskog rješenja dijele se na: 
+
+1. Korisničko sučelje,
+1. Brendiranje,
+1. Vizualni stil,
+1. Prilagođenje starijim korisnicima,
+1. Jasnoća informacija.
+
+Samo programsko rješenje “e-Bus” sastojat će se od korisničkog sučelja koji omogućuje jednostavno kretanje kroz različite funkcije kao što su: prikaz autobusnih linija, aktivnih voznih redova, te kupnju karata. Kako bi se olakšala svakodnevna upotreba programskog rješenja “e-Bus” od strane različitih korisnika, samo sučelje  treba biti što jednostavnije za korištenje. 
+
+Programsko rješenje “e-Bus” treba biti definirano i prikazano u skladu s brendiranjem tvrtke “Gradski autobusi Varaždin”. To uključuje korištenje službenih boja tvrtke, samog logotipa, te drugih elemenata.
+Kako bi se postigla ozbiljnost aplikacije, ali isto tako sama jednostavnost, koristit će se formalan i korporativan stil u dizajnu. To uključuje korištenje brendiranih boja tvrtke, jednostavne ikone koje će se koristiti u samome sučelju za prikaz informacija ili kretanje kroz dijelove programskog rješenje, te čiste linije čime se postiže jednostavan i profesionalan izgled. 
+
+Budući da su umirovljenici jedan od najčešćih korisnika usluge prijevoza autobusom, potrebno je definirati korisničko sučelje koje će biti prilagođeno potrebama umirovljenika. Sami elementi korisničkog sučelja za umirovljenike obuhvaća: veći font, jasne definirane upute i jednostavne ikone kako bi se na što efikasniji način olakšalo korištenje korisničkog sučelja programskog rješenja “e-Bus”. 
+
+S obzirom na velik broj raznolikih korisnika koji koriste usluge gradskog prijevoza autobusima, potrebno je osigurati da sve potrebne informacije budu jasno predstavljene i dostupne korisnicima. Time su definirane jasne oznake autobusnih linija, voznih redova, vremena dolaska/odlaska autobusa. Samim time olakšava se proces donošenja odluka od strane korisnika.
+
+### Upotrebljivost softvera
+
+Postoje određeni zahtjevi koji su vezani uz lakoću učenja i korištenja programskog rješenja upravljanja gradskim prijevozom putnika “e-Bus”. Zahtjevi vezano uz lakoću učenja su: 
+
+1. Jednostavnost korisničkog sučelja,
+1. Brzina unosa podataka,
+1. Smanjenje pogrešaka,
+1. Lakoća navigacije,
+1. Prilagodba za osobe s poteškoćama.
+
+Korisničko sučelje programskog rješenja “e-Bus” treba biti jednostavno za korištenje kako bi se olakšalo korištenje samog sustava od strane korisnika. Korisničko sučelje, također treba biti jednostavno i za zaposlenike tvrtke koji će ga uveliko koristiti za unos, promjenu ili uređivanje novih informacija. 
+
+Korisničko sučelje bi trebao omogućiti brz unos podataka, posebice za zaposlenike koji će putem korisničkog sučelja unositi, odnosno definirati autobuse, linije i vozne redove. Korisničko sučelje putem kojega korisnici upravljaju sa samim sustavom (npr. kupnja karte) također mora omogućiti brz unos podataka. Samim time, upotrebljavaju se obrasci s minimalnim brojem polja za unos informacija.
+
+Korisničko sučelje programskog rješenja “e-Bus” mora biti definirano tako da se na što efikasniji način smanji mogućnost unosa pogrešnih informacija. Također treba biti definirano tako da se smanji mogućnost pogrešnog rukovanja funkcionalnosti programskog rješenja. Potrebno je uključiti jasne upute za korisnike programskog rješenja, kao i zaposlenike koji će ga koristiti za provedbu poslovnih procesa.
+
+Korisničko sučelje treba omogućiti jednostavnu navigaciju i korištenje različitih dijelova programskog rješenja “e-Bus”. Jednostavna navigacija posebno je  važna za korisnike koji će učestalo koristiti javni prijevoz, te trebaju brz pristup informacijama.
+
+Korisničko sučelje programskog rješenja potrebno je prilagoditi starijim osobama i osobama s poteškoćama. Sama prilagodba vrši se u obliku prilagodbe fonta i uporaba zvučnih obavijesti kako bi se olakšalo korištenje korisničkog sučelja, odnosno samog sustava.
+
+### Performanse softvera
+
+Postoje određeni zahtjevi koji su vezani uz performanse programskog rješenja “e-Bus” koji je namijenjen upravljanju gradskim prijevozom putnika. Korištenjem ovih zahtjeva osigurava se visoka performansa sustava. Zahtjevi vezani uz performanse programskog rješenja su : 
+
+1. Brzina procesiranja,
+1. Brz odaziv,
+1. Preciznost rezultata,
+1. Skalabilnost,
+1. Dostupnost sustava.
+
+Programsko rješenje “e-Bus” treba biti što efikasnije optimiziran kako bi se svi podaci što brže procesuirali. Brzina procesiranja osigurava povećanu efikasnost u upravljanju gradskim prijevozom. 
+
+Korisnicima treba biti omogućen brz odaziv sustava prilikom pristupa potrebnih informacija. Programsko rješenje treba biti definirano tako da ima minimalno kašnjenje prilikom prikaza informacija kako bi korisnici što efikasnije mogli pristupiti potrebnim podacima. 
+
+Sustav u svakome trenutku treba pružiti točne informacije o voznim linijama i voznim redovima kako bi se što efikasnije smanjila mogućnost pogrešaka, te osigurala pouzdanost sustava.
+
+Programsko rješenje “e-Bus” treba biti skalabilan, odnosno treba se moći prilagoditi rastućim brojem korisnika, te potrebama tvrtke. Uključuje mogućnost dodavanja novih voznih linija, vozila ili autobusnih stanica bez negativnog utjecaja na performanse sustava.
+
+Korisnici u svakome trenutku trebaju moći pristupiti programskom rješenju “e-Bus” putem kioska, kako bi dobili pristup svim informacijama o gradskom prijevozu. Samim time osigurava se minimalno vrijeme nedostupnosti sustava (npr. zbog održavanja), te brzo obnovu rada u slučaju prekida.
+
+### Izvođenje softvera i okruženje
+
+Postoje određeni zahtjevi koji su vezani uz izvođenje softvera u određenom okruženju. Integracijom navedenih zahtjeva prilikom dizajna programskog rješenja osigurava se da sustav upravljanja gradskim prijevozom može pouzdano i učinkovito funkcionirati unutar različitih okruženja. Zahtjevi vezani uz izvođenje softvera i okruženja su: 
+
+1. Fizičko okruženje,
+1. Kompatibilnost s operacijskim sustavom,
+1. Podrška za različite uređaje,
+1. Redovito održavanje i nadogradnja. 
+
+Prilikom implementacije programskog rješenja “e-Bus”, potrebno je osigurati rad sustava u različitim fizičkim okruženjima na autobusnim stanicama (samim time obuhvaća stanice s visokom razinom buke, jakim osvjetljenjem ili prisutnošću prašine). Samo programsko rješenje treba biti otporno na vanjske utjecaje, kako se ne bi smanjila efikasnost samog sustava, te održala pouzdanost i stabilnost u radu. 
+
+Zbog uporabe različitih verzija operacijskih sustava, samo programsko rješenje treba biti kompatibilno s operacijskim sustavima koji se koristi na računalima ili uređajima, gdje će se izvoditi, odnosno koristiti samo programsko rješenje. Kompatibilnost programskog rješenja s operacijskim sustavom osigurava efikasno izvođenje poslovnih procesa bez određenih ograničenja, ili mogućih nastalih problema. 
+
+Samo programsko rješenje “e-Bus” potrebno je prilagoditi tako da se omogućuje izvođenje na različitim uređajima koji se koriste unutar tvrtke. Samim time potrebno je osigurati da programsko rješenje bude kompatibilno s stolnim i prijenosnim računalima. Samim time omogućava se pristup korisnicima ili zaposlenicima putem različitih uređaja, čime se povećava sama pristupačnost programskom rješenju.
+
+Redovitim održavanjem i provođenjem nadogradnji osiguravalo bi se poboljšanje performansi, sa ispravama grešaka, te dodavanja novih značajki kako bi se samo programsko rješenje “e-Bus” prilagodilo novim zahtjevima korisnika. Programsko rješenje “e-Bus” treba biti dizajnirano tako da omogućuje jednostavno održavanje i nadogradnju kako bi se osigurala dugoročna efikasnost i pouzdanost sustava.
+
+### Sigurnost i privatnost
+
+Implementacijom sigurnosnih zahtjeva osigurava se visoka razina zaštite osobnih i poslovnih podataka tvrtke. Postoje određeni zahtjevi koji su vezani uz provedbu sigurnosti, te održavanje privatnosti samih podataka. Neki od zahtjeva koji su vezani uz održavanje sigurnosti i privatnosti podataka su: 
+
+1. Zaštita osobnih podataka korisnika,
+1. Siguran prijenos podataka,
+1. Zaštita od napada,
+1. Ažuriranje sustava i određivanje pristupa,
+1. Obuka korisnika.
+
+Svi osobni podaci korisnika koji se upotrebljavaju tijekom uporabe programskog rješenja, trebaju biti zaštićeni od moguće zlouporabe. Samim time, potrebno je upotrebljavati određene tehnike enkripcije podataka koje će se primjenjivati prilikom prijenosa i pohrane samih podataka. Samo programsko rješenje treba biti usklađeno s propisanim pravnim okvirima koji reguliraju zaštitu osobnih podataka, kao što je GDPR. Propisani zakoni obuhvaćaju poštivanje podataka korisnika, njihov ispravak i brisanje, te obavještavanje o mogućim povredama sigurnosti.
+
+Podaci koji se koriste tijekom provođenja poslovnih procesa putem programskog rješenja “e-Bus” trebaju biti zaštićeni od neovlaštenog pristupa i njihove promjene. S pomoću određenih sigurnosnih protokola komunikacije (HTTPS), moguće je osigurati visoku razinu zaštite, odnosno enkripcije podataka prilikom prijenosa između dijelova sustava.
+
+Potrebno je osigurati da programsko rješenje “e-Bus” bude otporan na različite vrste “Cyber” napada, kako bi se osigurala pouzdanost, te stabilnost samoga sustava. Uporabom sigurnosnih protokola. te provođenjem redovitih ažuriranja može se postići određena razina otpornosti. 
+
+Kako bi se postigla veća stabilnost sustava, potrebno je osigurati ovlaštenja s pomoću kojih će samo ovlaštene osobe imati mogućnost pristupa određenim dijelovima sustava, ili podacima koji se nalaze unutar njega. Kako bi se uklonile ranjivosti programskog rješenja, te osigurala stabilnost samoga sustava, potrebno je provesti redovita ažuriranja. 
+
+Tijekom implementacije programskog rješenja “e-Bus”, koji dovodi digitalizaciju poslovnih procesa koji se izvode na “papiru”, potrebno je provesti odgovarajuću obuku zaposlenika. Zaposlenici koji upotrebljavaju programsko rješenje “e-Bus” trebaju biti educirani o sigurnosnim praksama, te postupcima korištenja samoga sustava, čime bi se smanjio rizik nastanka pogrešaka ili neodgovornih postupanja koji mogu rezultirati nastankom sigurnosnih incidenata.
+
+### Ostalo
+
+Implementacijom ostalih nefunkcionalnih zahtjeva osigurava se pouzdano, te korisnički orijentirano programsko rješenje koje odgovara potrebama putnika. Nefunkcionalni zahtjevi koji nisu navedeni unutar SRS dokumenta su sljedeći: 
+
+Prilagodljivost programskog rješenja,
+Održivost programskog rješenja,
+Lokalizacija sustava. 
+
+Programsko rješenje “e-Bus” treba biti maksimalno prilagodljivo, kako bi se osiguralo da se sam sustav može bez drastičnih preinaka prilagoditi novim zakonskim ili korisničkim zahtjevima.
+
+Kako bi se smanjili troškovi održavanja programskog rješenja, te podržao dugoročan razvoj samoga sustava, potrebno je da sustav bude održiv. To uključuje korištenje energetski učinkovite opreme, tehnologije, te različite oblike implementacijskih praksi. 
+
+Samo korisničko sučelje programskog rješenja treba podržavati više različitih jezika i valuta. Time se sustav prilagođava različitim korisnicima koji dolaze iz različitih regija.
+
+## Skice zaslona
+
