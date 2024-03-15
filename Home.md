@@ -1,5 +1,5 @@
 Welcome to the pi2024-zadace-pzvonarek20 wiki!
 
-#prvi naslov
+# Prvi naslov
 
-#drugi naslov
+# Drugi naslov
