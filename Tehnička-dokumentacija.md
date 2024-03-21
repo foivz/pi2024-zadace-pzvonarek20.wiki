@@ -283,7 +283,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 Identifikator| fz_z04
 -|-
 Zahtjev| Sustav će omogućiti određivanje voznih linija gradskog prijevoza. 
-Obrazloženje| Određivanje voznih linija putem programskog rješenja “e-Bus” omogućava efikasno planiranje autobusnih ruta, čime se postiže i potrebna razina organizacije. Samim time osigurava se točnije vrijeme dolaska autobusa na stanice, čime se postiže efikasnije upravljanje putničkim prijevozom. 
+Obrazloženje| Određivanje voznih linija putem programskog rješenja “e-Bus” omogućava efikasno planiranje autobusnih ruta, čime se postiže i potrebna razina organizacije. Samim time osigurava se točnije vrijeme dolaska autobusa na stanice, čime se postiže efikasnije upravljanje putničkim prijevozom. Zaposlenicima se dodjeljuje mogućnost unosa, modifikacije i brisanje podataka koji su vezani uz određivanje voznih linija gradskih prijevoza. Unutar korisničkog sučelja nalaze se minimalna polja za unos kako bi se smanjio mogućnost nastanka grešaka. Zaposlenicima se pruža mogućnost prikaza svih linija gradskog prijevoza. 
 Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, i izmjene podataka vezanih uz određivanje voznih linija.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
@@ -291,7 +291,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 Identifikator| fz_z05
 -|-
 Zahtjev| Sustav će omogućiti određivanje voznih redova gradskog prijevoza. 
-Obrazloženje| Određivanje voznih redova putem programskog rješenja “e-Bus” omogućava efikasno planiranje voznih redova, definiranih autobusnih ruta, čime se postiže i potrebna razina organizacije. Samim time osigurava se točnije vrijeme dolaska autobusa na stanice, čime se postiže efikasnije upravljanje putničkim prijevozom.
+Obrazloženje| Određivanje voznih redova putem programskog rješenja “e-Bus” omogućava efikasno planiranje voznih redova, definiranih autobusnih ruta, čime se postiže i potrebna razina organizacije. Samim time osigurava se točnije vrijeme dolaska autobusa na stanice, čime se postiže efikasnije upravljanje putničkim prijevozom. Zaposlenicima se dodjeljuje mogućnost unosa, modifikacije i brisanje podataka koji su vezani uz određivanje voznih redova. Zaposlenicima se pruža mogućnost prikaza svih autobusnih stanica.
 Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, te izmjene podataka vezanih uz određivanje voznih linija i voznih redova.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
