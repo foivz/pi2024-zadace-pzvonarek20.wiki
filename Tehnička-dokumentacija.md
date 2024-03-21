@@ -264,6 +264,10 @@ Način provjere| Upisom ispravnih korisničkih podataka, sustav treba potvrditi 
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
+Na slici ispod (slika 1.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za provedbu autentifikacije korisnika. 
+
+![fz_z01](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/d57bc04f-808e-4c83-ab0b-b9c21368c51c)
+
 Identifikator| fz_z02
 -|-
 Zahtjev| Sustav će omogućiti definiranje vozila voznog parka gradskog prijevoza.
