@@ -264,7 +264,7 @@ Način provjere| Upisom ispravnih korisničkih podataka, sustav treba potvrditi 
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
-Na slici ispod (slika 1.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za provedbu autentifikacije korisnika. 
+* Na slici ispod (slika 1.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za provedbu autentifikacije korisnika. 
 
 [![fz_z01](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/d57bc04f-808e-4c83-ab0b-b9c21368c51c)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/d57bc04f-808e-4c83-ab0b-b9c21368c51c)
 
@@ -276,6 +276,10 @@ Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, i uređivanj
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
+* Na slici ispod (slika 2.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za provedbu definiranja vozila voznog parka.
+
+[![fz_z02](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/41ee58a2-c1c3-422d-a7b2-6393567e0001)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/41ee58a2-c1c3-422d-a7b2-6393567e0001)
+
 Identifikator| fz_z03
 -|-
 Zahtjev| Sustav će omogućiti definiranje autobusnih stanica gradskog prijevoza.
@@ -283,6 +287,10 @@ Obrazloženje| Određivanje lokacija autobusnih stanica putem programskog rješe
 Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, i izmjene autobusnih stanica unutar sustava “e-Bus” od strane zaposlenika. 
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+* Na slici ispod (slika 3.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za definiranje autobusnih stanica.
+
+[![fz_z03](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/474e6270-93af-4908-b18a-741679a04986)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/474e6270-93af-4908-b18a-741679a04986)
 
 Identifikator| fz_z04
 -|-
@@ -292,6 +300,10 @@ Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, i izmjene po
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
+* Na slici ispod (slika 4.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za određivanje voznih linija gradskog prijevoza.
+
+[![fz_z04](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/a8d8723d-3664-40a6-af39-30976844aa99)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/a8d8723d-3664-40a6-af39-30976844aa99)
+
 Identifikator| fz_z05
 -|-
 Zahtjev| Sustav će omogućiti određivanje voznih redova gradskog prijevoza. 
@@ -299,6 +311,10 @@ Obrazloženje| Određivanje voznih redova putem programskog rješenja “e-Bus�
 Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, te izmjene podataka vezanih uz određivanje voznih linija i voznih redova.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+* Na slici ispod (slika 5.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za određivanje voznih redova gradskog prijevoza.
+
+[![fz_z05](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/8aae0df7-f309-4569-9ca8-c2c78e8232cf)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/8aae0df7-f309-4569-9ca8-c2c78e8232cf)
 
 Identifikator| fz_z06
 -|-
@@ -308,6 +324,10 @@ Način provjere| Provesti provjeru preciznosti određivanja lokacije autobusa na
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument)
 
+* Na slici ispod (slika 6.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za praćenje trenutne lokacije vozila.
+
+[![fz_z06](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/55c9d9c0-1462-4d14-a0c5-9df59660a236)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/55c9d9c0-1462-4d14-a0c5-9df59660a236)
+
 Identifikator| fz_z07
 -|-
 Zahtjev| Sustav će omogućiti izradu strukturiranih izvještaja. 
@@ -315,6 +335,10 @@ Obrazloženje| Programskim rješenjem “e-Bus” potrebno je omogućiti struktu
 Način provjere| Potrebno je provesti provjeru funkcionalnosti generiranja strukturiranog zapisa informacija o definiranom voznom parku, autobusnim stanicama, linijama, te aktivnim voznim redovima.
 Prioritet [1-5]| 2
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+* Na slici ispod (slika 7.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za izradu strukturiranih izvještaja.
+
+[![fz_z07](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/a332f4a8-a771-47c8-a1cb-da80d0c629b2)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/a332f4a8-a771-47c8-a1cb-da80d0c629b2)
 
 Identifikator| fz_z08
 -|-
@@ -324,6 +348,10 @@ Način provjere| Provjeriti funkcionalnost, odnosno točnost prikaza korisnika (
 Prioritet [1-5]| 2
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
+* Na slici ispod (slika 8.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za provedbu praćenja trenutnog broja putnika u autobusu.
+
+[![fz_z08](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/6a656f68-c357-44b2-bf11-dd342b784b9d)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/6a656f68-c357-44b2-bf11-dd342b784b9d)
+
 Identifikator| fz_k01
 -|-
 Zahtjev| Sustav će omogućiti jasan prikaz autobusnih linija gradskog prijevoza.
@@ -331,6 +359,10 @@ Obrazloženje| Točan i jasan prikaz autobusnih linija omogućuje korisnicima ja
 Način provjere| Provjeriti funkcionalnost prikaza svih autobusnih linija putem korisničkog sučelja (kioska). Također je potrebno provjeriti točnost informacija, te jesu li ažurirane sukladno definiranim zahtjevima.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+* Na slici ispod (slika 9.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane korisnika (putnika) za prikaz autobusnih linija gradskog prijevoza.
+
+[![fz_k01](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/694fedff-41bc-42ff-adbb-1f067f0ac276)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/694fedff-41bc-42ff-adbb-1f067f0ac276)
 
 Identifikator| fz_k02
 -|-
@@ -340,6 +372,10 @@ Način provjere| Provjeriti funkcionalnost prikaza aktivnih voznih redova putem 
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
+* Na slici ispod (slika 10.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane korisnika (putnika) za jasan prikaz aktivnih voznih redova.
+
+[![fz_k02](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/c341ddd2-8f0d-4980-bec8-8fbb6ac2e5ea)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/c341ddd2-8f0d-4980-bec8-8fbb6ac2e5ea)
+
 Identifikator| fz_k03
 -|-
 Zahtjev| Sustav će omogućiti prikaz vremena dolaska sljedećeg autobusa gradskog prijevoza.
@@ -347,6 +383,14 @@ Obrazloženje| Točan prikaz vremena koje je potrebno da sljedeći autobus dođe
 Način provjere| Potrebno je provjeriti funkcionalnost prikaza vremena do sljedećeg autobusa putem korisničkog sučelja. Samim time potrebno je provjeriti točnost, te preciznost određivanja vremena.
 Prioritet [1-5]| 2
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument.
+
+* Na slici ispod (slika 11.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane korisnika (putnika) za prikaz vremena dolaska sljedećeg autobusa.
+
+[![fz_k03v1](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/59a02989-e964-42ab-94f1-edfaeb2c2fa2)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/59a02989-e964-42ab-94f1-edfaeb2c2fa2)
+
+* Na sljedećoj slici (slika 12.) također je moguće vidjeti prikaz korisničkog sučelja za prikaz ukupnog vremena dolaska svih vozila.
+
+[![fz_k03v2](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/efd050b7-d4a3-40ae-822a-84ff7a7772ca)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/efd050b7-d4a3-40ae-822a-84ff7a7772ca)
 
 Identifikator| fz_k04
 -|-
@@ -356,6 +400,10 @@ Način provjere| Potrebno je provjeriti način prikaza svih informacija putem ko
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
+* Na slici ispod (slika 13.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane korisnika (putnika) za prikaz dodatnih informacija, s fokusom na umirovljenike.
+
+[![fz_k04](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/62637f6f-2974-40f4-b155-2f03d2c417e2)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/62637f6f-2974-40f4-b155-2f03d2c417e2)
+
 Identifikator| fz_k05
 -|-
 Zahtjev| Sustav će omogućiti kupnju karata putem postavljenih kioska.
@@ -363,6 +411,10 @@ Obrazloženje| Sustav omogućava putnicima kupnju karata putem postavljenih kios
 Način provjere| Potrebno je provjeriti funkcionalnost, odnosno mogućnost kupnje karata putem kioska. Samim time potrebno je provjeriti funkcionalnost sustava prilikom unosa potrebnih informacija od strane korisnika, te točnost prikaza informacija, zajedno sa definiranom cijenom ovisno o udaljenosti.
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+* Na slici ispod (slika 14.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane korisnika (putnika) za provedbu kupnje karata.
+
+[![fz_k05](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/b0a9d972-517e-4ba0-b760-570c91bcd860)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/b0a9d972-517e-4ba0-b760-570c91bcd860)
 
 Identifikator| fz_k06
 -|-
