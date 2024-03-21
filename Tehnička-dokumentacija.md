@@ -266,7 +266,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
 Identifikator| fz_z02
 -|-
-Zahtjev| Sustav će omogućiti definiranje vozila voznog parka poduzeća.
+Zahtjev| Sustav će omogućiti definiranje vozila voznog parka gradskog prijevoza.
 Obrazloženje| Definirana funkcionalnost omogućuje digitalno upravljanje i praćenje vozila voznoga parka, čime se povećava efikasnost organizacije parka, te pravilno raspoređivanje vozila na linijama. Omogućuje se korisnicima unos potrebnih informacija vezanih uz vozni park, sa mogućnosti brisanja i mijenjanja istih putem definiranih polja za unos. Zaposlenici imaju uvid u popis svih vozila voznoga parka, sa njihovim dodatnim informacijama. 
 Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, i uređivanja informacija o vozilima koji su dio voznoga parka putem korisničkog sučelja programskog rješenja (sustava).
 Prioritet [1-5]| 1
@@ -274,7 +274,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
 Identifikator| fz_z03
 -|-
-Zahtjev| Sustav će omogućiti definiranje autobusnih stanica poduzeća.
+Zahtjev| Sustav će omogućiti definiranje autobusnih stanica gradskog prijevoza.
 Obrazloženje| Određivanje lokacija autobusnih stanica putem programskog rješenja “e-Bus” omogućava bolje i jednostavnije praćenje lokacija, samu organizaciju, te njihovo označavanje. Samim time putnicima se olakšava pronalaženje potrebnih stanica, te pruža potrebne i točne informacije pomoću kojih bi jednostavnije donosili odluke. Zaposlenicima se dodjeljuje mogućnost unosa, modifikacije i brisanje podataka koji su vezani uz određivanje autobusnih stanica. Unutar korisničkog sučelja nalaze se minimalna polja za unos kako bi se smanjio mogućnost nastanka grešaka. Zaposlenicima se pruža mogućnost prikaza svih autobusnih stanica.
 Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, i izmjene autobusnih stanica unutar sustava “e-Bus” od strane zaposlenika. 
 Prioritet [1-5]| 1
@@ -306,7 +306,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument)
 
 Identifikator| fz_z07
 -|-
-Zahtjev| Sustav će omogućiti izradu strukturiranih izvještaja. Pri tome na izvještajima trebaju biti prikazane informacije o voznom parku, autobusnim stanicama, voznim linijama i voznim redovima. 
+Zahtjev| Sustav će omogućiti izradu strukturiranih izvještaja. 
 Obrazloženje| Programskim rješenjem “e-Bus” potrebno je omogućiti strukturirani ispis informacija. Time se omogućuje jasno i sustavno prikazivanje informacija poslovnih procesa kako bi se olakšalo daljnje planiranje i upravljanje samim sustavom prijevoza. Sve prikupljene informacije pohranjuju se unutar relacijske baze podataka, kojima zaposlenici mogu pristupiti putem korisničkog sučelja. 
 Način provjere| Potrebno je provesti provjeru funkcionalnosti generiranja strukturiranog zapisa informacija o definiranom voznom parku, autobusnim stanicama, linijama, te aktivnim voznim redovima.
 Prioritet [1-5]| 2
@@ -338,7 +338,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
 Identifikator| fz_k03
 -|-
-Zahtjev| Sustav će omogućiti praćenje i prikaz vremena dolaska sljedećeg autobusa gradskog prijevoza.
+Zahtjev| Sustav će omogućiti prikaz vremena dolaska sljedećeg autobusa gradskog prijevoza.
 Obrazloženje| Točan prikaz vremena koje je potrebno da sljedeći autobus dođe na definiranu stanicu pruža korisnicima jasan uvid u trenutnu situaciju, čime se pospješuje, te olakšava proces donošenja odluka od strane korisnika programskog rješenja. 
 Način provjere| Potrebno je provjeriti funkcionalnost prikaza vremena do sljedećeg autobusa putem korisničkog sučelja. Samim time potrebno je provjeriti točnost, te preciznost određivanja vremena.
 Prioritet [1-5]| 2
