@@ -56,17 +56,17 @@ Provedbom navedenog programskog rješenja očekujemo da će programsko rješenje
 
 U ovome dijelu prikazane su definicije, akronimi i skraćenice koje se javljaju unutar SRS dokumenta. Uz njihov popis, također je moguće vidjeti i njihov značaj. Definicije, akronimi i skraćenice koje se javljaju unutar SRS dokumenta su sljedeći :
 
-* e-Bus - naziv programskog rješenja za digitalizaciju poslovanja,
-* API - programsko sučelje za aplikacije (application programming interface), koristi se za strukturirani prijenos podataka između softverskih aplikacija,
-* GPS - globalni položajni sustav (Global Positioning System) je satelitski radio navigacijski sustav za određivanje položaja na Zemlji,
-* QR Code - dvodimenzionalni kod (Quick Response), tip je matričnog bar-koda koji omogućava brzu čitljivost i pohranu velike količine podataka,
-* Payment gateway - sustav sigurne online autorizacije i naplate kreditnih i debitnih kartica,
-* GDPR - opća uredba o zaštiti podataka (General Data Protection Regulation), regulira zaštitu podataka i privatnost osoba unutar Europske unije,
-* Cyber napadi - pokušaji izmjene svojstva računala na nedopušten način,
-* fz_z01 - prikaz oznake za prvi funkcionalni zahtjev koji se odnosi na zaposlenike tvrtke,
+* e-Bus - naziv programskog rješenja za digitalizaciju poslovanja.
+* API - programsko sučelje za aplikacije (application programming interface), koristi se za strukturirani prijenos podataka između softverskih aplikacija.
+* GPS - globalni položajni sustav (Global Positioning System) je satelitski radio navigacijski sustav za određivanje položaja na Zemlji.
+* QR Code - dvodimenzionalni kod (Quick Response), tip je matričnog bar-koda koji omogućava brzu čitljivost i pohranu velike količine podataka.
+* Payment Gateway - sustav sigurne online autorizacije i naplate kreditnih i debitnih kartica.
+* GDPR - opća uredba o zaštiti podataka (General Data Protection Regulation), regulira zaštitu podataka i privatnost osoba unutar Europske unije.
+* Cyberattack - pokušaji izmjene svojstva računala na nedopušten način.
+* fz_z01 - prikaz oznake za prvi funkcionalni zahtjev koji se odnosi na zaposlenike tvrtke.
 * fz_k01 - prikaz oznake za prvi funkcionalni zahtjev koji se odnosi na korisnike programskog rješenja.
 * Wireframe - prikaz skice zaslona programskog rješenja.
-* MockFlow - naziv aplikacije za izradu skice zaslona.
+* MockFlow - aplikacije za izradu skice zaslona.
 
 ### Reference
 
