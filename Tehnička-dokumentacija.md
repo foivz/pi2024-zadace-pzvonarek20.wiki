@@ -310,8 +310,6 @@ Način provjere| Provjeriti funkcionalnost, odnosno točnost prikaza korisnika (
 Prioritet [1-5]| 2
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
-
-
 Identifikator| fz_k01
 -|-
 Zahtjev| Sustav će omogućiti jasan prikaz autobusnih linija gradskog prijevoza.
@@ -362,7 +360,7 @@ Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
 ### Dinamika realizacija zahtjeva
 
-Unutar prve inicijalne verzije softvera, realizirat će se većina navedenih korisničkih zahtjeva kako bi se osigurala potpuna funkcionalnost sustava, te poboljšala kvaliteta pružene usluge prijevoza putnika. Zbog ograničenih resursa, te moguće složenosti implementacije određenih sustava, neki zahtjevi mogu biti ostavljeni za buduće verzije programskog rješenja. Neki od zahtjeva koji mogu biti za buduće verzije su: 
+Unutar prve inicijalne verzije softvera, realizirat će se svi navedeni korisnički zahtjevi kako bi se osigurala potpuna funkcionalnost sustava, te poboljšala kvaliteta pružene usluge prijevoza putnika. Zbog ograničenih resursa, te moguće složenosti implementacije određenih sustava, neki zahtjevi mogu biti ostavljeni za buduće verzije programskog rješenja. Neki od zahtjeva koji mogu biti za buduće verzije su: 
 
 1. Sustav povratnih poruka,
 1. Mobilna aplikacija.
