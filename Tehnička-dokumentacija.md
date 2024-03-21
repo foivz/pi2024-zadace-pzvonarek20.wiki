@@ -549,12 +549,62 @@ Samo korisničko sučelje programskog rješenja treba podržavati više različi
 
 ## Skice zaslona
 
-Uzimajući u obzir sve prikupljene zahtjeve, dizajn programskog rješenja treba biti usmjeren na pružanje jednostavnog i prilagođenog korisničkog sučelja. Korisničko sučelje uveliko utječe na efikasnost, te razumijevanje prikazanih informacija korisnicima tijekom korištenja samog programskog rješenja “e-Bus”, te samim time potrebno je definirati određene smjernice koje će se koristiti tijekom same izrade korisničkog sučelja programskog rješenja. Na sljedećim slikama ispod, moguće je vidjeti određene primjere, odnosno prikaze skica zaslona (wireframe) kako bi se na vizualan način predočilo koje funkcionalnosti programsko rješenje mora sadržavati. Same skice zaslona kreirane su s pomoću  “MockFlow aplikacije”. 
+Uzimajući u obzir sve prikupljene zahtjeve, dizajn programskog rješenja treba biti usmjeren na pružanje jednostavnog i prilagođenog korisničkog sučelja. Korisničko sučelje uveliko utječe na efikasnost, te razumijevanje prikazanih informacija korisnicima tijekom korištenja samog programskog rješenja “e-Bus”, te samim time potrebno je definirati određene smjernice koje će se koristiti tijekom same izrade korisničkog sučelja programskog rješenja. Na sljedećim slikama ispod, moguće je vidjeti određene primjere, odnosno prikaze skica zaslona (wireframe) kako bi se na vizualan način predočilo koje funkcionalnosti programsko rješenje mora sadržavati. 
 
-Na slici ispod (slika 1.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika prilikom provođenja poslovnih procesa. 
+* Na slici ispod (slika 1.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za provedbu autentifikacije korisnika.
 
-![Wireframe zaposlenika](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/0fa28abd-db0b-4c17-9bd6-34821e42b90c)
+![fz_z01](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/5bebda06-f354-46de-ab76-de490ccf2279)
 
-Na sljedećoj slici (slika 2.) nalazi se prikaz, odnosno korisničko sučelje programskog rješenja “e-Bus” kojeg će upotrebljavati korisnici gradskog prijevoza. Samo korisničko sučelje nalazit će se na postavljenom kiosku. Zbog fizičkih ograničenja postavljena od strane kioska, informacije moraju biti jednostavno strukturirane, te samo korisničko sučelje mora biti jednostavno dizajnirano kako bi se povećala efikasnost uporabe od strane korisnika. 
+* Na slici ispod (slika 2.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za provedbu definiranja vozila voznog parka.
 
-![Wireframe korisnika](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/107dbeb2-1b81-4e56-a306-4217baa639d1)
+![fz_z02](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/41732f61-c2a0-4c49-bd7b-bf0963664e2a)
+
+* Na slici ispod (slika 3.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za definiranje autobusnih stanica.
+
+![fz_z03](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/c859185d-5d90-44c7-910d-b87613ba8ac0)
+
+* Na slici ispod (slika 4.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za određivanje voznih linija gradskog prijevoza.
+
+![fz_z04](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/1557e6ea-e1f0-4d2a-8690-b5b06e26dc81)
+
+* Na slici ispod (slika 5.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za određivanje voznih redova gradskog prijevoza.
+
+![fz_z05](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/4210d29b-7816-4b31-8850-02d6d66d598e)
+
+* Na slici ispod (slika 6.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za praćenje trenutne lokacije vozila.
+
+![fz_z06](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/d96dfdab-86ea-4a2e-81d2-a7666ef4fca3)
+
+* Na slici ispod (slika 7.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za izradu strukturiranih izvještaja.
+
+![fz_z07](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/efb5b6e8-2e53-45c3-8a92-94e6fefa476e)
+
+* Na slici ispod (slika 8.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane zaposlenika za provedbu praćenja trenutnog broja putnika u autobusu.
+
+![fz_z08](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/14b8b146-289a-43ca-ac98-70ac9db583ad)
+
+* Na slici ispod (slika 9.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane korisnika (putnika) za prikaz autobusnih linija gradskog prijevoza.
+
+![fz_k01](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/da367b4c-e6cf-4dee-ac50-273d10f35d5b)
+
+* Na slici ispod (slika 10.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane korisnika (putnika) za jasan prikaz aktivnih voznih redova.
+
+![fz_k02](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/107d21b6-430f-4836-8dbe-064bfeac27ae)
+
+* Na slici ispod (slika 11.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane korisnika (putnika) za prikaz vremena dolaska sljedećeg autobusa.
+
+![fz_k03v1](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/44adf867-1944-4eda-ad46-2881fc298111)
+
+* Na sljedećoj slici (slika 12.) također je moguće vidjeti prikaz korisničkog sučelja za prikaz ukupnog vremena dolaska svih vozila.
+
+![fz_k03v2](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/ae8c6575-3e03-4a81-ab47-23f6f0985f8b)
+
+* Na slici ispod (slika 13.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane korisnika (putnika) za prikaz dodatnih informacija, s fokusom na umirovljenike.
+
+![fz_k04](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/fc6a84b0-70a7-447b-939b-a570d8280428)
+
+* Na slici ispod (slika 14.) moguće je vidjeti prikaz, odnosno skicu korisničkog sučelja koji će biti korišten od strane korisnika (putnika) za provedbu kupnje karata.
+
+![fz_k05](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/60cabbd7-ee11-4a7f-a6c1-e3078ca544b8)
+
+
