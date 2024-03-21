@@ -23,6 +23,7 @@ Buduće programsko rješenje nazivat će se “e-Bus”. Naziv je odabran kako b
 Programsko rješenje “e-Bus” je potpuno novo rješenje, koje će u velikoj većini zamijeniti papirnate sustave vođenja poslovanja, te definiranih poslovnih procesa.
 Funkcionalnost programskog rješenja bit će podijeljena na dva dijela : funkcionalnosti vezane uz zaposlenike i funkcionalnosti koji su vezani uz korisnike programskog rješenja. Funkcionalnosti vezane uz zaposlenike su sljedeće : 
 
+1. Ograničenje pristupa programskog rješenju
 1. Definirane i uređivanje voznog parka,
 1. Definiranje i uređivanje autobusnih stanica,
 1. Definirane i uređivanje voznih linija,
@@ -75,11 +76,9 @@ Korišteni dokumenti, web stranice, standardi i druge specifikacije koji se kori
 
 * MireoFleet [MF] (2024.). Sustav za GPS praćenje vozila i radnih strojeva. Preuzeto 13.03.2024. s https://www.mireofleet.com/
 
-* Hayes, A. (2024). Quick Response (QR) Code: Definition and How QR Codes Work. Preuzeto 14.03.2024. s 
-* https://www.investopedia.com/terms/q/quick-response-qr-code.asp
+* Hayes, A. (2024). Quick Response (QR) Code: Definition and How QR Codes Work. Preuzeto 14.03.2024. s https://www.investopedia.com/terms/q/quick-response-qr-code.asp
 
-* Hrvatski Telekom [HT] (2024.). Sigurna naplata karticama u vašoj e-trgovini. Preuzeto 15.03.2024. s 
-* https://www.hrvatskitelekom.hr/poslovni/ict/payway?gad_source=1&gclid=CjwKCAjw48-vBhBbEiwAzqrZVN8WWffYs70Wl5JLIeeImyLCBOxDcEpL5pf-UlEB05sUtwfeAI8e5BoCSxsQAvD_BwE
+* Hrvatski Telekom [HT] (2024.). Sigurna naplata karticama u vašoj e-trgovini. Preuzeto 15.03.2024. s https://www.hrvatskitelekom.hr/poslovni/ict/payway?gad_source=1&gclid=CjwKCAjw48-vBhBbEiwAzqrZVN8WWffYs70Wl5JLIeeImyLCBOxDcEpL5pf-UlEB05sUtwfeAI8e5BoCSxsQAvD_BwE
 
 * Vlada Republike Hrvatske [VRH] (2024.). Opća uredba o zaštiti podataka (GDPR). Preuzeto 15.03.2024. s https://gov.hr/hr/sto-je-opca-uredba-o-zastiti-podataka-eng-general-data-protection-regulation-gdpr/1868?lang=hr
 
@@ -133,6 +132,7 @@ Programsko rješenje “e-Bus” predstavlja novo programsko rješenje koje će 
 
 Programsko rješenje “e-Bus” treba obavljati glavne definirane funkcije. Funkcije koje su vezane uz samo provođenje poslovnih procesa, odnosno funkcije koje će upotrebljavati zaposlenici tvrtke putem korisničkog sučelja su sljedeće : 
 
+1. Ograničavanje pristupa programskom rješenju
 1. Definiranje i upravljanje vozilima i autobusnim stanicama,
 1. Definiranje i upravljanje voznih linija i voznog reda,
 1. Praćenje lokacije vozila,
@@ -146,6 +146,8 @@ Glavne funkcije koje će upotrebljavati korisnici (putnici) programskog rješenj
 1. Prikaz dodatnih informacija za putnike (fokus na umirovljenicima),
 1. Sustav za kupovinu karata,
 1. Funkcija za automatizirano očitavanje karata.
+
+Funkcija ograničavanja pristupa programskom rješenju omogućuje provedbu procesa kontrole zaposlenika, kako bi se odredila prava pristupa resursima koje zaposlenici mogu koristiti unutar programskog rješenja.
 
 Funkcija upravljanja vozilima i autobusnim stanicama omogućava definiranje i upravljanje svim vozilima koji su dio voznog parka tvrtke, kao i definiranje i administraciju autobusnih stanica putem digitalnog sučelja.
 
@@ -256,13 +258,21 @@ Funkcionalni zahtjevi potrebni su kako bi se definirale ključne funkcionalnosti
 
 Identifikator| fz_z01
 -|-
+Zahtjev| Sustav će omogućiti pristup samo autentificiranim zaposlenicima.
+Obrazloženje| Programsko rješenje "e-Bus" mora ograničiti pristup osjetljivim podacima sustava. Samo ovlašteni zaposlenici imaju mogućnost pristupa funkcionalnostima programskog rješenja, pomoću kojih se provode poslovni procesi. 
+Način provjere| Upisom ispravnih korisničkih podataka, sustav treba potvrditi uspješnu autentifikaciju, te omogućiti korisniku daljnji radu programskog rješenja. 
+Prioritet [1-5]| 1
+Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
+
+Identifikator| fz_z02
+-|-
 Zahtjev| Sustav će omogućiti definiranje vozila voznog parka poduzeća.
 Obrazloženje| Definirana funkcionalnost omogućuje digitalno upravljanje i praćenje vozila voznoga parka, čime se povećava efikasnost organizacije parka, te pravilno raspoređivanje vozila na linijama. Omogućuje se korisnicima unos potrebnih informacija vezanih uz vozni park, sa mogućnosti brisanja i mijenjanja istih putem definiranih polja za unos. Zaposlenici imaju uvid u popis svih vozila voznoga parka, sa njihovim dodatnim informacijama. 
 Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, i uređivanja informacija o vozilima koji su dio voznoga parka putem korisničkog sučelja programskog rješenja (sustava).
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
-Identifikator| fz_z02
+Identifikator| fz_z03
 -|-
 Zahtjev| Sustav će omogućiti definiranje autobusnih stanica poduzeća.
 Obrazloženje| Određivanje lokacija autobusnih stanica putem programskog rješenja “e-Bus” omogućava bolje i jednostavnije praćenje lokacija, samu organizaciju, te njihovo označavanje. Samim time putnicima se olakšava pronalaženje potrebnih stanica, te pruža potrebne i točne informacije pomoću kojih bi jednostavnije donosili odluke. Zaposlenicima se dodjeljuje mogućnost unosa, modifikacije i brisanje podataka koji su vezani uz određivanje autobusnih stanica. Unutar korisničkog sučelja nalaze se minimalna polja za unos kako bi se smanjio mogućnost nastanka grešaka. Zaposlenicima se pruža mogućnost prikaza svih autobusnih stanica.
@@ -270,7 +280,7 @@ Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, i izmjene au
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
-Identifikator| fz_z03
+Identifikator| fz_z04
 -|-
 Zahtjev| Sustav će omogućiti određivanje voznih linija gradskog prijevoza. 
 Obrazloženje| Određivanje voznih linija putem programskog rješenja “e-Bus” omogućava efikasno planiranje autobusnih ruta, čime se postiže i potrebna razina organizacije. Samim time osigurava se točnije vrijeme dolaska autobusa na stanice, čime se postiže efikasnije upravljanje putničkim prijevozom. 
@@ -278,7 +288,7 @@ Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, i izmjene po
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
-Identifikator| fz_z04
+Identifikator| fz_z05
 -|-
 Zahtjev| Sustav će omogućiti određivanje voznih redova gradskog prijevoza. 
 Obrazloženje| Određivanje voznih redova putem programskog rješenja “e-Bus” omogućava efikasno planiranje voznih redova, definiranih autobusnih ruta, čime se postiže i potrebna razina organizacije. Samim time osigurava se točnije vrijeme dolaska autobusa na stanice, čime se postiže efikasnije upravljanje putničkim prijevozom.
@@ -286,7 +296,7 @@ Način provjere| Provesti provjeru funkcionalnosti unosa, pregleda, te izmjene p
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
-Identifikator| fz_z05
+Identifikator| fz_z06
 -|-
 Zahtjev| Sustav će omogućiti praćenje trenutne lokacije autobusa u realnom vremenu.
 Obrazloženje| Određivanje trenutne lokacije autobusa uveliko pomaže zaposlenicima tvrtke praćenje i upravljanje vozilima koji su dio voznoga parka. Također sama funkcionalnost upotpunit će sigurnosne i logističke potrebe tvrtke. Zaposlenici putem korisničkog sučelja imaju mogućnost prikaza prijeđenih autobusnih stanica, sa trenutnom lokacijom (posljednjom stanicom) gdje je autobus pristao. 
@@ -294,7 +304,7 @@ Način provjere| Provesti provjeru preciznosti određivanja lokacije autobusa na
 Prioritet [1-5]| 1
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument)
 
-Identifikator| fz_z06
+Identifikator| fz_z07
 -|-
 Zahtjev| Sustav će omogućiti izradu strukturiranih izvještaja. Pri tome na izvještajima trebaju biti prikazane informacije o voznom parku, autobusnim stanicama, voznim linijama i voznim redovima. 
 Obrazloženje| Programskim rješenjem “e-Bus” potrebno je omogućiti strukturirani ispis informacija. Time se omogućuje jasno i sustavno prikazivanje informacija poslovnih procesa kako bi se olakšalo daljnje planiranje i upravljanje samim sustavom prijevoza. Sve prikupljene informacije pohranjuju se unutar relacijske baze podataka, kojima zaposlenici mogu pristupiti putem korisničkog sučelja. 
@@ -302,7 +312,7 @@ Način provjere| Potrebno je provesti provjeru funkcionalnosti generiranja struk
 Prioritet [1-5]| 2
 Izvor/porijeklo| Zadani (definirani) zahtjevi od strane korisnika (dokument).
 
-Identifikator| fz_z07
+Identifikator| fz_z08
 -|-
 Zahtjev| Sustav će omogućiti praćenje trenutnog broja putnika u autobusu.
 Obrazloženje| Programsko rješenje “e-Bus” treba omogućiti prikupljanje povratnih informacija u obliku broja putnika koji koriste uslugu prijevoza. Samim time potrebno je osigurati i način prilikom kojega se broj putnika smanjuje prilikom izlaska iz autobusa. Praćenjem broja putnika može se osigurati kontinuirano i efikasno poboljšanje pružane usluge, te osigurati potrebe korisnika. 
@@ -439,11 +449,11 @@ Postoje određeni zahtjevi koji su vezani uz izvođenje softvera u određenom ok
 1. Podrška za različite uređaje,
 1. Redovito održavanje i nadogradnja. 
 
-Prilikom implementacije programskog rješenja “e-Bus”, potrebno je osigurati rad sustava u različitim fizičkim okruženjima na autobusnim stanicama (samim time obuhvaća stanice s visokom razinom buke, jakim osvjetljenjem ili prisutnošću prašine). Samo programsko rješenje treba biti otporno na vanjske utjecaje, kako se ne bi smanjila efikasnost samog sustava, te održala pouzdanost i stabilnost u radu. 
+Prilikom implementacije programskog rješenja “e-Bus”, potrebno je osigurati rad sustava u različitim fizičkim okruženjima na autobusnim stanicama. Samo programsko rješenje treba biti otporno na vanjske utjecaje, kako se ne bi smanjila efikasnost samog sustava, te održala pouzdanost i stabilnost u radu. 
 
 Zbog uporabe različitih verzija operacijskih sustava, samo programsko rješenje treba biti kompatibilno s operacijskim sustavima koji se koristi na računalima ili uređajima, gdje će se izvoditi, odnosno koristiti samo programsko rješenje. Kompatibilnost programskog rješenja s operacijskim sustavom osigurava efikasno izvođenje poslovnih procesa bez određenih ograničenja, ili mogućih nastalih problema. 
 
-Samo programsko rješenje “e-Bus” potrebno je prilagoditi tako da se omogućuje izvođenje na različitim uređajima koji se koriste unutar tvrtke. Samim time potrebno je osigurati da programsko rješenje bude kompatibilno s stolnim i prijenosnim računalima. Samim time omogućava se pristup korisnicima ili zaposlenicima putem različitih uređaja, čime se povećava sama pristupačnost programskom rješenju.
+Samo programsko rješenje “e-Bus” potrebno je prilagoditi tako da se omogućuje izvođenje na različitim uređajima koji se koriste unutar tvrtke. Samim time potrebno je osigurati da programsko rješenje bude kompatibilno s stolnim i prijenosnim računalima. 
 
 Redovitim održavanjem i provođenjem nadogradnji osiguravalo bi se poboljšanje performansi, sa ispravama grešaka, te dodavanja novih značajki kako bi se samo programsko rješenje “e-Bus” prilagodilo novim zahtjevima korisnika. Programsko rješenje “e-Bus” treba biti dizajnirano tako da omogućuje jednostavno održavanje i nadogradnju kako bi se osigurala dugoročna efikasnost i pouzdanost sustava.
 
@@ -471,9 +481,9 @@ Tijekom implementacije programskog rješenja “e-Bus”, koji dovodi digitaliza
 
 Implementacijom ostalih nefunkcionalnih zahtjeva osigurava se pouzdano, te korisnički orijentirano programsko rješenje koje odgovara potrebama putnika. Nefunkcionalni zahtjevi koji nisu navedeni unutar SRS dokumenta su sljedeći: 
 
-Prilagodljivost programskog rješenja,
-Održivost programskog rješenja,
-Lokalizacija sustava. 
+1. Prilagodljivost programskog rješenja,
+1. Održivost programskog rješenja,
+1. Lokalizacija sustava. 
 
 Programsko rješenje “e-Bus” treba biti maksimalno prilagodljivo, kako bi se osiguralo da se sam sustav može bez drastičnih preinaka prilagoditi novim zakonskim ili korisničkim zahtjevima.
 
