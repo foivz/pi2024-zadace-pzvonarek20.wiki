@@ -125,7 +125,7 @@ Stanje sustava nakon pojave iznimke| Nije primjenjivo.
 Standardni proces| (1) Zaposlenik pristupa formi za izradu i ispis strukturiranih izvještaja (2) Sustav prikazuje elemente forme za izradu i ispis strukturiranih izvještaja (3) Zaposlenik odabire element poslovanja za koji želi izraditi izvještaj (4) Sustav na temelju odabira izrađuje strukturirani izvještaj (5) Zaposlenik dobije uvid u strukturirani izvještaj (5) Zaposlenik odabire mogućnost ispisa na papir (6) Sustav priprema strukturirani izvještaj za ispis na papir (7) Sustav ispisuje strukturirani izvještaj na papir (8) Zaposlenik traži izlaz iz forme za izradu i ispis strukturiranih izvještaja (9) Sustav zatvara formu za izradu i ispis strukturiranih izvještaja
 Alternativni način| (1-2) Kao i standardni proces, (3') Zaposlenik odustaje od uvida u strukturirani izvještaj (4'-9') Sustav zatvara formu za pregled trenutne lokacije autobusa bez spremanja promjena.
 
-## Specifikacija slučaja korištenja "Definiranje vozila voznog parka gradskog prijevoza".
+## Specifikacija slučaja korištenja "Definiranje vozila voznog parka gradskog prijevoza [UC1]".
 
 ### Detaljna specifikacija UC1
 
