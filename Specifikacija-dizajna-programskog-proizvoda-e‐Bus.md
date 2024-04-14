@@ -19,3 +19,111 @@ Unutar specifikacija navedeno je da će sudionici programskog rješenja „e-Bus
 
 [![Dijagram slučajeva korištenja](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/74417734-484d-4775-b265-55fc13b2b708)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/74417734-484d-4775-b265-55fc13b2b708)
 
+Kako bi se osiguralo da dijagram slučajeva korištenja bude jasan, potrebno je odabrati kratke i jasne nazive slučajeva korištenja, te je iste potrebno jasno opisati. Svi navedeni slučajevi korištenja koji su prikazani unutar dijagrama slučajeva korištenja opisani su u tabličnom obliku s pomoću predloška "Cockburnovih smjernica", s pomoću kojih je strukturiran pristup opisu slučajeva korištenja. Opisi slučajeva korištenja su sljedeći : 
+
+Naziv| Opis| 
+-|-
+Naziv| Prijavljivanje u sustav.
+Kratki opis| Prije korištenja aplikacije, od svakog se zaposelnika traži prijava i aplikaciju kako bi se ograničio pristup samome sustavu. 
+Sudionici| Zaposlenik.
+Okidači| Zaposlenik traži pristup aplikaciji.
+Preduvjet| Zaposlenik posjeduje korisničke podatke.
+Stanje sustava nakon uspješnog izvršavanja| Zaposlenik je prijavljen unutar aplikacije.
+Iznimke| Ne postoji zaposlenik s upisanim korisničkim podacima. 
+Stanje sustava nakon pojave iznimke| Zaposlenik nije prijavljen u aplikaciji. 
+Standardni proces|(1)	Zaposlenik unosi korisničke podatke, (2)	Zaposlenik traži pristup aplikaciji, (3)	Sustav dohvaća unesene podatke,  (4)	Sustav provjerava ispravnost unesenih korisničkih podataka, (5)	Sustav šalje poruku o uspješnosti prijave, (6)	Zaposlenik pristupa mogućnostima aplikacije
+Alternativni proces| (1-4) Kao i standardni proces, (5') Aplikacija šalje poruku o grešci (6') Zaposlenik prima poruku o grešci
+
+Naziv| Opis| 
+-|-
+Naziv| Definiranje vozila voznog parka gradskog prijevoza.
+Kratki opis| Zaposlenici pomoću forme za unos novih vozila voznog parka, unose potrebne podatke o novim vozilima.
+Sudionici| Zaposlenik.
+Okidači| Zaposlenik pristupa formi za unos novih vozila.
+Preduvjet| Zaposlenik je prijavljen unutar aplikacije.
+Stanje sustava nakon uspješnog izvršavanja| Evidentirana su i pohranjena nova vozila voznog parka.
+Iznimke| Nije primjenjivo.
+Stanje sustava nakon pojave iznimke| Nije primjenjivo.
+Standardni proces| (1) Zaposlenik pristupa formi za unos novih vozila voznog parka, (2) Sustav prikazuje elemente forme za unos novih vozila, (3) Zaposlenik unosi podatke unutar elemente forme, (4) Sustav prikazuje unesene podatke, (5) Zaposlenik traži pohranu unesenih podataka novih vozila, (6) Sustav utvrđuje da li je zaposlenik unio sve potrebne podatke, (7) Sustav pohranjuje podatke novih vozila,(8) Sustav osvježava formu za unos podataka novih vozila, (9) Zaposlenik traži uvid o svim vozilima voznog parka, (10) Sustav prikazuje sva postojeća vozila voznog parka, (11) Zaposlenik traži izlaz iz forme za unos novih vozila, (12) Sustav zatvara formu za unos novih vozila.
+Alternativni proces| **A** (1-2) Kao i standardni proces, (3') Zaposlenik mijenja ili briše podatke o novim vozilima, (4-12) Kao i standardni proces.**B** (1-6) Kao i standardni proces, (7') Zaposlenik odustaje od spremanja promjena (8'-13') Sustav zatvara formu za unos novih vozila bez spremanja promjena. **C** (1-5) Kao i standardni proces, (6') Sustav utvrđuje da zaposlenik nije popunio sve elemente forme, (7') Sustav prikazuje poruku pogreške, (6-12) Kao i standardni proces (pod uvjetom pravilnog unosa svih podataka).
+
+Naziv| Opis| 
+-|-
+Naziv| Definiranje autobusnih stanica gradskog prijevoza.
+Kratki opis| Zaposlenici pomoću forme za unos novih autobusnih stanica gradskog prijevoza, unose potrebne podatke o novim stanicama.
+Sudionici| Zaposlenik.
+Okidači| Zaposlenik pristupa formi za unos autobusnih stanica.
+Preduvjet| Zaposlenik je prijavljen unutar aplikacije.
+Stanje sustava nakon uspješnog izvršavanja| Evidentirane su i pohranjene nove autobusne stanice gradskog prijevoza, odnosno njihovi potrebni podaci.
+Iznimke| Nije primjenjivo.
+Stanje sustava nakon pojave iznimke| Nije primjenjivo.
+Standardni proces| (1) Zaposlenik pristupa formi za unos novih autobusnih stanica, (2) Sustav prikazuje elemente forme za unos novih autobusnih stanica, (3) Zaposlenik unosi podatke unutar elemente forme, (4) Sustav prikazuje unesene podatke, (5) Zaposlenik traži pohranu unesenih podataka novih autobusnih stanica, (6) Sustav utvrđuje da li je zaposlenik unio sve potrebne podatke, (7) Sustav pohranjuje podatke novih autobusnih stanica, (8) Sustav osvježava formu za unos podataka novih vozila, (9) Zaposlenik traži uvid o pregledu svih lokacija definiranih autobusnih stanica, (10) Sustav prikazuje sve postojeće lokacije autobusnih stanica, (11) Zaposlenik traži izlaz iz forme za unos novih autobusnih stanica, (12) Sustav zatvara formu za unos novih autobusnih stanica.
+Alternativni proces| **A** (1-2) Kao i standardni proces, (3') Zaposlenik mijenja ili briše podatke o novim autobusnim stanicama, (4-12) Kao i standardni proces. **B** (1-6) Kao i standardni proces, (7') Zaposlenik odustaje od spremanja promjena (8'-12') Sustav zatvara formu za unos novih vozila bez spremanja promjena.**C** (1-5) Kao i standardni proces, (6') Sustav utvrđuje da zaposlenik nije popunio sve elemente forme, (7') Sustav prikazuje poruku pogreške, (6-12) Kao i standardni proces (pod uvjetom pravilnog unosa svih podataka).
+
+Naziv| Opis| 
+-|-
+Naziv| Definiranje voznih linija gradskog prijevoza.
+Kratki opis| Zaposlenici pomoću forme za unos novih gradskih linija prijevoza , unose potrebne podatke, odnosno definiraju nove vozne linije gradskog prijevoza.
+Sudionici| Zaposlenik.
+Okidači| Zaposlenik pristupa formi za unos, odnosno definiranje novih autobusnih linija.
+Preduvjet| (1) Zaposlenik je prijavljen unutar aplikacije, (2) Definirane su potrebne autobusne stanice gradskog prijevoza.
+Stanje sustava nakon uspješnog izvršavanja| Evidentirane su i pohranjene (definirane) nove linije gradskog prijevoza, odnosno njihovi potrebni podaci.
+Iznimke| Prethodno nisu definirane autobusne stanice gradskog prijevoza.
+Stanje sustava nakon pojave iznimke| Vozne linije gradskog prijevoza nije moguće definirati.
+Standardni proces| (1) Zaposlenik pristupa formi za unos novih voznih linija gradskog prijevoza, (2) Sustav prikazuje elemente forme za unos novih linija gradskog prijevoza, (3) Zaposlenik unosi podatke unutar elemente forme, (4) Sustav prikazuje unesene podatke, (5) Zaposlenik odabire prethodno definirane autobusne stanice (6) Sustav prikazuje autobusne stanice kojima se definira vozna linija gradskog prijevoza (7) Zaposlenik traži pohranu unesenih podataka novih voznih linija gradskih prijevoza, (8) Sustav utvrđuje da li je zaposlenik unio sve potrebne podatke, (9) Sustav pohranjuje podatke novih voznih linija gradskog prijevoza, (10) Sustav osvježava formu za unos podataka novih vozila, (11) Zaposlenik traži uvid o pregledu svih definiranih voznih linija gradskog prijevoza, (12) Sustav prikazuje sve postojeće vozne linije gradskog prijevoza, (13) Zaposlenik traži izlaz iz forme za unos novih autobusnih stanica, (14) Sustav zatvara formu za unos novih voznih linija gradskog prijevoza.
+Alternativni način| **A** (1-2) Kao i standardni proces, (3') Zaposlenik mijenja ili briše podatke o novim autobusnim stanicama, (4-14) Kao i standardni proces. **B** (1-5) Kao i standardni proces, (7') Zaposlenik odustaje od spremanja promjena (8'-14') Sustav zatvara formu za unos novih vozila bez spremanja promjena. **C** (1-7) Kao i standardni proces, (8') Sustav utvrđuje da zaposlenik nije popunio sve elemente forme, (9') Sustav prikazuje poruku pogreške, (8-14) Kao i standardni proces (pod uvjetom pravilnog unosa svih podataka).
+
+Naziv| Opis| 
+-|-
+Naziv| Definiranje voznih redova gradskog prijevoza.
+Kratki opis| Zaposlenici pomoću forme za unos voznih redova gradskog prijevoza, unose potrebne podatke, odnosno definiraju nove vozne redove gradskog prijevoza.
+Sudionici| Zaposlenik.
+Okidači| Zaposlenik pristupa formi za unos, odnosno definiranje novih voznih redova.
+Preduvjet| (1) Zaposlenik je prijavljen unutar aplikacije, (2) Definirana su potrebna vozila voznog parka, (3) Definirane su potrebne vozne linije gradskog prijevoza.
+Stanje sustava nakon uspješnog izvršavanja| Evidentirani su i pohranjeni (definirani) novi vozni redovi gradskog prijevoza, odnosno njihovi potrebni podaci.
+Iznimke| (1) Prethodno nisu definirana vozila voznog parka, (2) Prethodno nisu definirane vozne linije gradskog prijevoza.
+Stanje sustava nakon pojave iznimke| Vozne redove gradskog prijevoza nije moguće definirati.
+Standardni proces| (1) Zaposlenik pristupa formi za unos novih voznih redova gradskog prijevoza, (2) Sustav prikazuje elemente forme za unos novih voznih redova gradskog prijevoza, (3) Zaposlenik unosi podatke unutar elemente forme, (4) Sustav prikazuje unesene podatke,
+(5) Zaposlenik odabire prethodno definirane vozne linije (6) Sustav prikazuje odabrane vozne linije kojima se definira vozni red gradskog prijevoza (7) Zaposlenik odabire prethodno definirani vozni park (8) Sustav prikazuje odabrani definirani vozni park kojim se definira vozni red gradskog prijevoza (9) Zaposlenik traži pohranu unesenih podataka novih voznih linija gradskih prijevoza, (10) Sustav utvrđuje da li je zaposlenik unio sve potrebne podatke, (11) Sustav pohranjuje podatke novih voznih linija gradskog prijevoza, (12) Sustav osvježava formu za unos podataka novih vozila, (13) Zaposlenik traži uvid o pregledu svih definiranih voznih redova gradskog prijevoza, (14) Sustav prikazuje sve postojeće vozne redove gradskog prijevoza, (15) Zaposlenik traži izlaz iz forme za unos novih autobusnih stanica, (16) Sustav zatvara formu za unos novih voznih linija gradskog prijevoza.
+Alternativni način| **A** (1-2) Kao i standardni proces, (3') Zaposlenik mijenja ili briše podatke o novim autobusnim stanicama, (4-14) Kao i standardni proces. **B** (1-8) Kao i standardni proces, (9') Zaposlenik odustaje od spremanja promjena (10'-16') Sustav zatvara formu za unos novih vozila bez spremanja promjena. **C** (1-9) Kao i standardni proces, (10') Sustav utvrđuje da zaposlenik nije popunio sve elemente forme, (11') Sustav prikazuje poruku pogreške, (10-16) Kao i standardni proces (pod uvjetom pravilnog unosa svih podataka).
+
+Naziv| Opis| 
+-|-
+Naziv| Praćenje broja putnika gradskog prijevoza.
+Kratki opis| Zaposlenicima se omogućuje prikaz broja putnika pomoću forme za praćenje broja putnika unutar autobusa gradskog prijevoza.
+Sudionici| Zaposlenici.
+Okidači| Zaposlenik pristupa formi za unos i pregled.
+Preduvjet| Zaposlenik je prijavljen unutar aplikacije.
+Stanje sustava nakon uspješnog izvršavanja| Prikazani su podaci o broju putnika koji su koristili uslugu gradskog prijevoza u određenom vremenu.
+Iznimke| Nije primjenjivo.
+Stanje sustava nakon pojave iznimke| Nije primjenjivo.
+Standardni proces| (1) Zaposlenik pristupa formi za pregled broja putnika gradskog prijevoza, (2) Sustav prikazuje elemente forme za praćenje broja putnika gradskog prijevoza (3) Zaposlenik unosi podatke unutar elemenata forme, (4) Sustav prikazuje unesene podatke (5) Zaposlenik traži ispis podataka o broju putnika (6) Sustav utvrđuje je li zaposlenik unio sve potrebne podatke, (7) Sustav prikazuje podatke o broju putnika, ovisno o unesenim podacima forme (8) Sustav osvježava formu za provjeru sljedećeg broja putnika (9) Zaposlenik traži uvid o pregledu ukupnog broja putnika gradskog prijevoza (10) Sustav prikazuje ukupan broj putnika koji su koristiit gradski prijevoz, te njihove podatke, (11) Zaposlenik traži izlaz iz forme za pregled broja putnika gradskog prijevoza (12) Sustav zatvara formu za pregled ukupnog broja putnika
+Alternativni način| **A** (1-2) Kao i standardni proces, (3') Zaposlenik mijenja ili briše podatke forme pregleda broja putnika, (4-12) Kao i standardni proces. **B** (1-8) Kao i standardni proces, (9') Zaposlenik odustaje od pretrage broja putnika (10'-12') Sustav zatvara formu za pregled broja putnika bez spremanja promjena
+
+Naziv| Opis| 
+-|-
+Naziv| Praćenje trenutne lokacije autobusa u realnom vremenu.
+Kratki opis| Zaposlenicima se omogućuje praćenje lokacije autobusa u realnom vremenu pomoću definirane forme.
+Sudionici| Zaposlenici.
+Okidači| Zaposlenik pristupa formi za unos i pregled.
+Preduvjet| Zaposlenik je prijavljen unutar aplikacije.
+Stanje sustava nakon uspješnog izvršavanja| Prikazana je trenutna lokacija autobusa u realnom vremenu sa preciznošću posljednje prijeđene stanice.
+Iznimke| Nije primjenjivo.
+Stanje sustava nakon pojave iznimke| Nije primjenjivo.
+Standardni proces| (1) Zaposlenik pristupa formi za pregled trenutne lokacije autobusa (2) Sustav prikazuje elemente forme za praćenje trenutne lokacije autobusa (3) Zaposlenik unosi podatke unutar elemenata forme, (4) Sustav prikazuje unesene podatke (5) Zaposlenik traži ispis podataka o trenutnoj lokaciji autobusa (6) Sustav utvrđuje je li zaposlenik unio sve potrebne podatke, (7) Sustav prikazuje podatke o trenutnoj lokaciji autobusa, ovisno o unesenim podacima forme (8) Sustav osvježava formu za provjeru sljedeće lokacije autobusa (9) Zaposlenik traži uvid o pregledu svih lokacija gdje se nalaze autobusi gradskog prijevoza (10) Sustav prikazuje sve trenutne lokacije autobusa, te njihove podatke
+(11) Zaposlenik traži izlaz iz forme za pregled trenutne lokacije autobusa, (12) Sustav zatvara formu za pregled trenutne lokacije autobusa.
+Alternativni način| **A** (1-2) Kao i standardni proces, (3') Zaposlenik mijenja ili briše podatke forme praćenja lokacije autobusa, (4-12) Kao i standardni proces. **B** (1-8) Kao i standardni proces, (9') Zaposlenik odustaje od uvida o trenutnoj lokaciji autobusa (10'-12') Sustav zatvara formu za pregled trenutne lokacije autobusa bez spremanja promjena.
+
+Naziv| Opis| 
+-|-
+Naziv| Izrada i ispis strukturiranih izvještaja.
+Kratki opis| Zaposlenicima se omogućuje izrada strukturiranih izvještaja pomoću forme, te njih ispis na papir.
+Sudionici| Zaposlenici.
+Okidači| Zaposlenik pristupa formi za izradu i ispis strukturiranih izvještaja.
+Preduvjet| Zaposlenik je prijavljen unutar aplikacije.
+Stanje sustava nakon uspješnog izvršavanja| Izrađuju se i prikazuju svi strukturirani izvještaji koji sadrže informacije poslovanja, te se omogućuje njihov ispis na papir.
+Iznimke| Nije primjenjivo.
+Stanje sustava nakon pojave iznimke| Nije primjenjivo.
+Standardni proces| (1) Zaposlenik pristupa formi za izradu i ispis strukturiranih izvještaja (2) Sustav prikazuje elemente forme za izradu i ispis strukturiranih izvještaja (3) Zaposlenik odabire element poslovanja za koji želi izraditi izvještaj (4) Sustav na temelju odabira izrađuje strukturirani izvještaj (5) Zaposlenik dobije uvid u strukturirani izvještaj (5) Zaposlenik odabire mogućnost ispisa na papir (6) Sustav priprema strukturirani izvještaj za ispis na papir (7) Sustav ispisuje strukturirani izvještaj na papir (8) Zaposlenik traži izlaz iz forme za izradu i ispis strukturiranih izvještaja (9) Sustav zatvara formu za izradu i ispis strukturiranih izvještaja
+Alternativni način| (1-2) Kao i standardni proces, (3') Zaposlenik odustaje od uvida u strukturirani izvještaj (4'-9') Sustav zatvara formu za pregled trenutne lokacije autobusa bez spremanja promjena.
+
