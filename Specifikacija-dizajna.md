@@ -256,4 +256,34 @@ Vidljivost atributa i metoda označeni su simbolom (+) čime se označava da su 
 
 [![Dijagram klase za praćenje broja putnika](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/4a2e9930-ca9d-416e-a048-dc621a44372a)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/4a2e9930-ca9d-416e-a048-dc621a44372a)
 
+## Kompletan dijagram klasa
 
+Na temelju definiranih dijagrama klasa, kreiran je kompletan dijagram klasa na kojemu je moguće vidjeti sve definirane klase, zajedno sa njihovim atributima i metodama. Kompletan dijagram klasa sastoji se od sljedećih klasa: 
+
+1. Dijagram klase za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza",
+1. Dijagram slijeda za slučaj korištenja "Praćenje broja putnika gradskog prijevoza".
+
+Navedene klase prethodno su opisane unutar sekcija : dijagram klasa UC1 i dijagram klasa UC2. Kompletan dijagram klasa moguće je vidjeti na slici ispod (slika 8.)
+
+[![Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/1137384f-6d04-4a93-8902-d3340a3c598c)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/1137384f-6d04-4a93-8902-d3340a3c598c)
+
+## Kompletan model podataka (ERA dijagram)
+
+Sam ERA model prikazuje dio sustava programskog rješenja e-Bus. Prikazani ERA model sastoji se od ukupno 8 tablica (entiteta) koji su opisani definiranim atributima. Samim time, tablica „Zaposlenici“ sastoji se od sljedećih atributa : OIB_zaposlenika, ime_zaposlenika, prezime_zaposlenika, adresa_zaposlenika, spol i kontakt. Tablica „Korisnički_račun“ koristi se za praćenje i označavanje korisničkih računa zaposlenika, gdje se tablica sastoji od sljedećih atributa : ID_kor_racima, korime i  lozinka. Tablica „Vozila“ koristi se za praćenje i definiranje novih vozila voznog parka, te se sastoji od sljedećih atributa : ID_vozila, vrsta_vozila, tablica_vozila, namjena_koristenja i detaljne_informacije. Tablica „Vozni_red“ koristi se za praćenje i definiranje voznih redova, na temelju kojih se prati broj putnika gradskog prijevoza. Sama tablica sastoji se od sljedećih atributa : ID_voznog_reda, naziv_voznog_reda, ucestalost_prolaza. 
+
+Tablica „Broj putnika“ omogućava zapis, te prikaz broja putnika ovisno o definiranim parametrima. Sama tablica sastoji se od sljedećih atributa : ID_popisa, naziv_popisa, broj_putnika i datum_pregleda. Tablice „Vozna_linija“, „Stanica“ i „Vrsta_stanice“ popratne su tablice, odnosno one su definirane iz potrebe korištenja testnih podataka, kako bi se ostali (odabrani dijelovi Use Case dijagrama) mogli provesti. Samim time, tablica „Vozna linija“ koristi se za praćenje i definiranje voznih linija od strane zaposlenika, i sastoji se od sljedećih atributa :  : ID_vozne_linije, naziv_vozne_linije, adresa_polazista i adresa_odredista. Tablica „Stanica“ koristi se za definiranje i praćenje broja potrebnih stanica, te se samim time sastoji od sljedećih tributa : ID_stanice, adresa_stanice, mjesto_stanice, naziv_stanice i oznaka_stanice. Tablica „Vrsta_stanice“ koristi se za praćenje i definiranje vrsta stanica, te se sastoji od sljedećih atributa : ID_vrste_stanice, naziv_vrste i opis_vrste. Kompletan ERA model programskog rješenja "e-Bus" moguće je vidjeti na slici ispod (slika 9.).
+
+[![ERA model](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/be21128e-0fe0-4c0b-8faa-2b60b3e80c4e)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/be21128e-0fe0-4c0b-8faa-2b60b3e80c4e)
+
+Prevođenjem kreiranog ERA modela, dobivena je relacijska shema koja je definirana programsko rješenje e-Bus. Primarni ključevi prikazani su podebljanim slovima, dok su vanjski ključevi prikazani s pomoću kosog teksta. Relacijska shema na temelju definiranog EVA modela je sljedeća : 
+
+* Korisnički račun (**ID_kor_racuna**, korime, lozinka, _OIB_zaposlenika_),
+* Zaposlenici (**OIB_zaposlenika**, ime_zaposlenika, prezime_zaposlenika, adresa, spol, kontakt),
+* Vozila (**ID_vozila**, vrsta_vozila, tablica_vozila, namjena_korištenja, detaljne_informacije, _OIB_zaposlenika_),
+* Vozni red (**ID_voznog_reda**, naziv_voznog_reda, učestalost_prolaza, _ID_vozne_linije, ID_vozila_),
+* Broj putnika (**ID_popisa**, naziv_popisa, datum_pregleda, broj_putnika, _ID_voznog_reda_),
+* Vozna linija (**ID_vozne_linije**, naziv_vozne_linije, adresa_polazista, adresa_odredista, _ID_stanice_),
+* Stanica (**ID_stanice**, adresa_stanice, mjesto_stanice, naziv_stanice, oznaka_stanice, _ID_vrste_stanice_),
+* Vrsta stanice (**ID_vrste_stanice**, naziv_vrste_stanice, opis_stanice).
+
+ 
