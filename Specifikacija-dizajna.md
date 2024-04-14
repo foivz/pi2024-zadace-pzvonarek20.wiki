@@ -194,6 +194,66 @@ Vidljivost atributa i metoda označeni su simbolom (+) čime se označava da su 
 
 ### Detaljna specifikacija UC2
 
-Funkcija za praćenje putnika u autobusu omogućuje praćenje putnika koji koriste uslugu prijevoza. Samo praćenje putnika koristi se u svrhu mogućeg poboljšanja usluge. Programsko rješenje “e-Bus” treba omogućiti prikupljanje povratnih informacija u obliku broja putnika koji koriste uslugu prijevoza. Samim time potrebno je osigurati i način prilikom kojega se broj putnika smanjuje prilikom izlaska iz autobusa. Praćenjem broja putnika može se osigurati kontinuirano i efikasno poboljšanje pružane usluge, te osigurati potrebe korisnika.
+Funkcija za praćenje putnika u autobusu omogućuje praćenje putnika koji koriste uslugu prijevoza. Samo praćenje putnika koristi se u svrhu mogućeg poboljšanja usluge. Programsko rješenje “e-Bus” treba omogućiti prikupljanje povratnih informacija u obliku broja putnika koji koriste uslugu prijevoza. Samim time potrebno je osigurati i način prilikom kojega se broj putnika smanjuje prilikom izlaska iz autobusa. Praćenjem broja putnika može se osigurati kontinuirano i efikasno poboljšanje pružane usluge, te osigurati potrebe korisnika. Detaljna specifikacija slučaja korištenja "Praćenje broja putnika gradskog prijevoza" je sljedeća :
+
+Naziv| Opis| 
+-|-
+Naziv| Praćenje broja putnika gradskog prijevoza.
+Kratki opis| Zaposlenicima se omogućuje prikaz broja putnika pomoću forme za praćenje broja putnika unutar autobusa gradskog prijevoza.
+Sudionici| Zaposlenici.
+Okidači| Zaposlenik pristupa formi za unos i pregled.
+Preduvjet| Zaposlenik je prijavljen unutar aplikacije.
+Stanje sustava nakon uspješnog izvršavanja| Prikazani su podaci o broju putnika koji su koristili uslugu gradskog prijevoza u određenom vremenu.
+Iznimke| Nije primjenjivo.
+Stanje sustava nakon pojave iznimke| Nije primjenjivo.
+Standardni proces| (1) Zaposlenik pristupa formi za pregled broja putnika gradskog prijevoza, (2) Sustav prikazuje elemente forme za praćenje broja putnika gradskog prijevoza (3) Zaposlenik unosi podatke unutar elemenata forme, (4) Sustav prikazuje unesene podatke (5) Zaposlenik traži ispis podataka o broju putnika (6) Sustav utvrđuje je li zaposlenik unio sve potrebne podatke, (7) Sustav prikazuje podatke o broju putnika, ovisno o unesenim podacima forme (8) Sustav osvježava formu za provjeru sljedećeg broja putnika (9) Zaposlenik traži uvid o pregledu ukupnog broja putnika gradskog prijevoza (10) Sustav prikazuje ukupan broj putnika koji su koristiit gradski prijevoz, te njihove podatke, (11) Zaposlenik traži izlaz iz forme za pregled broja putnika gradskog prijevoza (12) Sustav zatvara formu za pregled ukupnog broja putnika
+Alternativni način| **A** (1-2) Kao i standardni proces, (3') Zaposlenik mijenja ili briše podatke forme pregleda broja putnika, (4-12) Kao i standardni proces. **B** (1-8) Kao i standardni proces, (9') Zaposlenik odustaje od pretrage broja putnika (10'-12') Sustav zatvara formu za pregled broja putnika bez spremanja promjena
+
+### Skice ekrana uključenih u UC2
+
+
+### Dijagram slijeda UC2
+
+Unutar dijagrama slijeda za slučaj korištenja "Praćenje broja putnika gradskog prijevoza", sudionik se prikazuje s pomoću objekta Zaposlenik, a sustav s pomoću objekta BrojPutnikaForm, RepozatorijBrojaPutnika, te sloj za pristup bazi. Forma za pregled broja putnika predstavlja sučelje između zaposlenika i sustava, te joj dodjeljujemo stereotip sustava. Repozitorij broja putnika promatra se kao kontrolni element koji upravlja tijekom iteracije i koordinacije drugih objekata koji su uključeni u slučaj korištenja, te mu je dodijeljen stereotip kontrole. Sloj za pristup bazi podataka promatra se kao element koji je odgovoran za komunikaciju s bazom, te joj je dodijeljen stereotip granice, budući da predstavlja granicu prema drugom vanjskom sustavu (bazi podataka). 
+
+Komunikacija između objekata se odvija na sljedeći način : zaposlenik unosi potrebne podatke unutar definirane forme, te klikom na gumb „Potvrdi“ traži pretragu i prikaz izvještaja o broju putnika ovisno o unesenim podacima forme. Repozitorij broja putnika dohvaća unesene podatke kao ulazne parametre metode DohvatiPodatke. Sloj za pristup bazi podataka zatim uspostavlja vezu prema bazi podataka, te dohvaća podatke vezane uz broj putnika. Repozitorij broja putnika prihvaća dohvaćene podatke, te se kreira novi objekt Broj Putnika. Nakon dohvate podataka, sloj za pristup baze podataka zatvara vezu prema bazi podataka. Zatim se iz kreiranog objekta Broj Putnika prosljeđuju dohvaćeni podaci metodom prosljeđivanja. Naposljetku se zaposleniku na formi za prikaz broja putnika prikazuje izvještaj s rezultatima broja putnika ovisno o unesenim ulaznim parametrima. Dijagram slijeda za slučaj korištenja "Praćenje broja putnika gradskog prijevoza" moguće je vidjeti na slici ispod (slika 5.).
+
+[![Dijagram slijeda na razini dizajna za praćenje broja putnika](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/5f7c4f0a-2a84-46c1-bfa6-c897130d95ec)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/5f7c4f0a-2a84-46c1-bfa6-c897130d95ec)
+
+### Dijagram aktivnosti UC2
+
+Proces za slučaj korištenja definiranje vozila voznog parka sastoji se od sljedećih aktivnosti : 
+
+* Zaposlenik traži prikaz forme za unos potrebnih podataka za prikaz broja putnika,
+* Sustav prikazuje, odnosno generira potrebnu formu,
+* Sustav omogućuje unos podataka od strane zaposlenika unutar elemente forme,
+* Sustav omogućuje potvrdu unesenih podataka,
+* Sustav utvrđuje jesu li svi elementi forme ispravno ispunjeni,
+* Sustav omogućuje dohvaćanje podataka o broju putnika, ovisno o unesenim podacima unutar elemenata forme,
+* Sustav izrađuje strukturirani izvještaj, unutar kojega su prikazani podaci o broju putnika.
+
+U konkretan slučaj korištenja uključena su dva sudionika : zaposlenik i sustav e-Bus. Okidač slučaja korištenja je zaposlenik, te je početni čvor postavljen u njegovu domenu odgovornosti. Klikom na gumb za ulazak u formu unutar izbornika, zaposlenik traži prikaz elemenata forme. Navedene akcije definirane su odabirom grafičkog elementa Activity, te se između njih nalaze kontrolne veze (Control Flow).  Zatim je odabran grafički element Action, te se u domenu odgovornosti sustava dodaje aktivnost unutar koje se opisuju koraci koji se poduzimaju kako bi se ispitala ispravnost unesenih podataka unutar elemenata forme. 
+
+Aktivnost dohvatiti popis broja putnika započinje otvaranjem forme za prikaz broja putnika koji koriste uslugu gradskog prijevoza. Prilikom otvaranja forme, prikazuju se svi njegovi elementi, te se omogućuje unos podataka unutar njih od strane zaposlenika. Nakon unosa podataka od strane zaposlenika, pritiskom na gumb „Potvrdi“ započinje provjera unesenih podataka, odnosno jesu li popunjeni svi elementi forme prije dohvaćanja samih podataka (broja putnika). Ako određen element forme nije popunjen, tada se aktivnost provjere završava, te se zahtijeva od strane zaposlenika da popuni prazni element forme. Ako su svi elementi forme popunjeni, tada se iz repozitorija dohvaća popis broja putnika ako postoje za unesene podatke (elemente forme). Ako za unesene podatke, nema navedenog broja putnika, tada se aktivnost dohvaćanja završava. Ako za navedene elemente forme postoji broj putnika gradskog prijevoza, tada se popis broja putnika dohvaća i pohranjuje unutar strukturiranog izvještaja za prikaz. Nakon pohrane dohvaćenih podataka (trenutnog broja putnika) unutar forme, tada se prikazuje strukturirani izvještaj zaposleniku. Na samome posljetku, Zaposlenik provjerava dobiveni strukturirani izvještaj. Dijagram slijeda za slučaj korištenja "Praćenje broja putnika gradskog prijevoza" moguće je vidjeti na slici ispod (slika 6.).
+
+[![Dijagram aktivnosti na srednjoj razini apstrakcije za praćenje broja putnika](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/710c4056-4c64-454f-9f85-cbe011036fb1)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/710c4056-4c64-454f-9f85-cbe011036fb1)
+
+### Dijagram klasa UC2
+
+Dijagram klase je određena vrsta strukturnog dijagrama koji se primjenjuje u modeliranju orijentiranim na objekte koji omogućuju prikaz statičke strukture sustava. Na samome dijagramu klase za slučaj korištenja „Praćenje broja putnika u gradskom prijevozu“ moguće je vidjeti pet različitih klasa: Zaposlenik, BrojPutnikaForma, RepozitorijBrojaPutnika, SlojZaPristupBazi i Broj putnika. Svaka klasa unutar dijagrama ima definirane, odnosno dodijeljene atribute i metode, dok strelice između klasa označavaju njihove odnose.
+
+Klasa Zaposlenik ima dva atributa: „korime“ i „lozinka“, te definirane metode „PretraziBrojPutnika()“, „IspisIzvještaja()“ i „PregledUkupnogBrojaPutnika()“. Metoda „PretraziBrojPutnika“ omogućava pretraživanje broja putnika od strane zaposlenika, metoda „IspisIzvještaja“ omogućava ispis izvještaja o broju putnika gradskog prijevoza, te metoda „PregledUkupnogBrojaPutnika“ omogućava prikaz ukupnog broja putnika gradskog prijevoza.
+
+Klasa “BrojPutnikaForma” predstavlja formu za upravljanje informacijama o broju putnika. Sastoji se od 5 definiranih atributa: “dgvBrojPutnik” (služi za prikaz informacija o broju putnik), “btnPretrazi” (gumb za pretraživanje), “btnIspisi” (gumb za ispis), “btnPregledUkupnogBrojaPutnik” (gumb za pregled ukupnoga broja) i “btnSearchNumberOfPassengers” (gumb za pretraživanje po broju). Također se sastoji do 3 metode: “btnSearch()”, “btnPrint()” i “btnSearchNumberOfPassengers”.
+
+RepozitorijBrojaPutnika je klasa repozitorija koja se sastoji od tri metode : „PretraziBrojPutnika()“ (metoda koja omogućuje pretraživanje broja putnika), „IspisiDetalje()“ (metoda koja omogućuje ispis detalja o broju putnika) i „PregledUkupnogBrojaPutnika()“ (metoda koja omogućava pregled ukupnog broja putnika).
+
+SlojZaPristupBazi je klasa koja se sastoji od dvije metode : „SpojiSeNaBazu()“ (omogućuje uspostavljanje veze s bazom podataka) i „zatvoriVezu()“ (zatvaranje veze s bazom podataka).
+
+Klasa „Broj putnika“ sastoji se od ukupno 6 različitih atributa koji se koriste za praćenje informacija o broju putnika koji se dodaje od strane zaposlenika. Atributi klase „Broj putnika“ su sljedeći : „idIzvještaja“, „voznaLinija“, „vozniRed“, „vozilaVoznogReda“ , i „brojPutnika“.
+
+Vidljivost atributa i metoda označeni su simbolom (+) čime se označava da su metode i atributi javno vidljivi. Samim time nasljeđivanje između klasa prikazana je s pomoću strelica s praznim trokutastim vrhom, čime se definira da jedna klasa nasljeđuje atribute i metode druge klase. Veze između klasa prikazuju se s pomoću strelica, te opisuju kako su klase povezane jedna s drugom. Na primjer, klasa „BrojPutnikaForma“ može biti povezana s klasom „RepozitorijBrojaPutnika“ kako bi pristupio svim potrebnim podacima o broju putnika. Asocijacije između različitih klasa prikazane su s pomoću linija koje povezuju same klase. Definirane linije prikazuju da objekt jedne klase ima određenu vrstu veze s objektom druge klase. Agregacija i kompozicija posebna su vrsta asocijacije koje pokazuju odnos između definiranih klasa. Agregacija je prikazana s pomoću praznog dijamanta, dok je kompozicija prikazana s punim dijamantom. Dijagram klase za slučaj korištenja “Praćenje broja putnika u gradskom prijevozu” moguće je vidjeti na slici ispod (slika 7.).
+
+[![Dijagram klase za praćenje broja putnika](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/4a2e9930-ca9d-416e-a048-dc621a44372a)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/4a2e9930-ca9d-416e-a048-dc621a44372a)
 
 
