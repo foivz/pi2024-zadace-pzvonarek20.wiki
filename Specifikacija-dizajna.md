@@ -127,4 +127,4 @@ Alternativni način| (1-2) Kao i standardni proces, (3') Zaposlenik odustaje od 
 
 ## Specifikacija slučaja korištenja "Definiranje vozila voznog parka gradskog prijevoza".
 
-### Detaljna specifikacija slučaja korištenja "Definiranje vozila voznog parka gradskog prijevoza"
+### Detaljna specifikacija slučaja korištenja UC1
