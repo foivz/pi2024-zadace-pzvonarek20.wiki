@@ -282,7 +282,7 @@ Na temelju definiranih dijagrama klasa, kreiran je kompletan dijagram klasa na k
 1. Dijagram klase za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza",
 1. Dijagram slijeda za slučaj korištenja "Praćenje broja putnika gradskog prijevoza".
 
-Navedene klase prethodno su opisane unutar sekcija : dijagram klasa UC1 i dijagram klasa UC2. Kompletan dijagram klasa moguće je vidjeti na slici ispod (slika 12.)
+Navedene klase prethodno su opisane unutar sekcija : dijagram klasa UC1 i dijagram klasa UC2. Kompletan dijagram klasa moguće je vidjeti na slici ispod (slika 12.).
 
 [![Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/1137384f-6d04-4a93-8902-d3340a3c598c)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/1137384f-6d04-4a93-8902-d3340a3c598c)
 
