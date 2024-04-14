@@ -19,8 +19,6 @@ Unutar specifikacija navedeno je da će sudionici programskog rješenja „e-Bus
 
 [![Dijagram slučajeva korištenja](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/74417734-484d-4775-b265-55fc13b2b708)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/74417734-484d-4775-b265-55fc13b2b708)
 
-## Specifikacija slučaja korištenja
-
 Kako bi se osiguralo da dijagram slučajeva korištenja bude jasan, potrebno je odabrati kratke i jasne nazive slučajeva korištenja, te je iste potrebno jasno opisati. Svi navedeni slučajevi korištenja koji su prikazani unutar dijagrama slučajeva korištenja opisani su u tabličnom obliku s pomoću predloška "Cockburnovih smjernica", s pomoću kojih je strukturiran pristup opisu slučajeva korištenja. Opisi slučajeva korištenja su sljedeći : 
 
 Naziv| Opis| 
@@ -126,3 +124,7 @@ Iznimke| Nije primjenjivo.
 Stanje sustava nakon pojave iznimke| Nije primjenjivo.
 Standardni proces| (1) Zaposlenik pristupa formi za izradu i ispis strukturiranih izvještaja (2) Sustav prikazuje elemente forme za izradu i ispis strukturiranih izvještaja (3) Zaposlenik odabire element poslovanja za koji želi izraditi izvještaj (4) Sustav na temelju odabira izrađuje strukturirani izvještaj (5) Zaposlenik dobije uvid u strukturirani izvještaj (5) Zaposlenik odabire mogućnost ispisa na papir (6) Sustav priprema strukturirani izvještaj za ispis na papir (7) Sustav ispisuje strukturirani izvještaj na papir (8) Zaposlenik traži izlaz iz forme za izradu i ispis strukturiranih izvještaja (9) Sustav zatvara formu za izradu i ispis strukturiranih izvještaja
 Alternativni način| (1-2) Kao i standardni proces, (3') Zaposlenik odustaje od uvida u strukturirani izvještaj (4'-9') Sustav zatvara formu za pregled trenutne lokacije autobusa bez spremanja promjena.
+
+## Specifikacija slučaja korištenja "Definiranje vozila voznog parka gradskog prijevoza".
+
+### Detaljna specifikacija slučaja korištenja "Definiranje vozila voznog parka gradskog prijevoza"
