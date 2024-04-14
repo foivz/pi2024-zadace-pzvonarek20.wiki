@@ -189,3 +189,11 @@ Klasa „Vozila“ sastoji se od ukupno 6 različitih atributa koji se koriste z
 Vidljivost atributa i metoda označeni su simbolom (+) čime se označava da su metode i atributi javno vidljivi. Samim time nasljeđivanje između klasa prikazana je s pomoću strelica s praznim trokutastim vrhom, čime se definira da jedna klasa nasljeđuje atribute i metode druge klase. Veze između klasa prikazuju se s pomoću strelica, te opisuju kako su klase povezane jedna s drugom. Na primjer, klasa „VozniParkForma“ može biti povezana s klasom „RepozitorijVoznogParka“ kako bi pristupio svim potrebnim podacima o vozilima. Asocijacije između različitih klasa prikazane su s pomoću linija koje povezuju same klase. Definirane linije prikazuju da objekt jedne klase ima određenu vrstu veze s objektom druge klase. Agregacija i kompozicija posebna su vrsta asocijacije koje pokazuju odnos između definiranih klasa. Agregacija je prikazana s pomoću praznog dijamanta, dok je kompozicija prikazana s punim dijamantom. Dijagram klase za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza" moguće je vidjeti na slici ispod (slika 4.).
 
 [![Dijagram klase za unos novog vozila](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/98bff363-ac4d-463a-8827-58a93616aefb)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/98bff363-ac4d-463a-8827-58a93616aefb)
+
+## Specifikacija slučaja korištenja "Praćenje broja putnika gradskog prijevoza [UC2]"
+
+### Detaljna specifikacija UC2
+
+Funkcija za praćenje putnika u autobusu omogućuje praćenje putnika koji koriste uslugu prijevoza. Samo praćenje putnika koristi se u svrhu mogućeg poboljšanja usluge. Programsko rješenje “e-Bus” treba omogućiti prikupljanje povratnih informacija u obliku broja putnika koji koriste uslugu prijevoza. Samim time potrebno je osigurati i način prilikom kojega se broj putnika smanjuje prilikom izlaska iz autobusa. Praćenjem broja putnika može se osigurati kontinuirano i efikasno poboljšanje pružane usluge, te osigurati potrebe korisnika.
+
+
