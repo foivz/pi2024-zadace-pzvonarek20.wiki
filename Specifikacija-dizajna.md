@@ -148,12 +148,28 @@ Alternativni proces| **A** (1-2) Kao i standardni proces, (3') Zaposlenik mijenj
 
 ### Dijagram slijeda UC1
 
-Unutar dijagrama slijeda za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza", sudionik se prikazuje pomoću objekta Zaposlenik, a sustav pomoću objekta VozniParkForm, Repozatorij voznog parka, te sloj za pristup bazi. Forma za unos vozila voznog parka predstavlja sučelje između zaposlenika i sustava, te joj dodjeljujemo stereotip sustava. Repozitorij nastavnika promatra se kao kontrolni element koji upravlja tijekom iteracije i koordinacije drugih objekata koji su uključeni u slučaj korištenja, te mu je dodijeljen stereotip kontrole. Sloj za pristup bazi podataka promatra se kao element koji je odgovoran za komunikaciju s bazom, te joj je dodijeljen stereotip granice, budući da predstavlja granicu prema drugom vanjskom sustavu (bazi podataka). 
+Unutar dijagrama slijeda za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza", sudionik se prikazuje s pomoću objekta Zaposlenik, a sustav s pomoću objekta VozniParkForm, Repozatorij voznog parka, te sloj za pristup bazi. Forma za unos vozila voznog parka predstavlja sučelje između zaposlenika i sustava, te joj dodjeljujemo stereotip sustava. Repozitorij nastavnika promatra se kao kontrolni element koji upravlja tijekom iteracije i koordinacije drugih objekata koji su uključeni u slučaj korištenja, te mu je dodijeljen stereotip kontrole. Sloj za pristup bazi podataka promatra se kao element koji je odgovoran za komunikaciju s bazom, te joj je dodijeljen stereotip granice, budući da predstavlja granicu prema drugom vanjskom sustavu (bazi podataka). 
 
 Komunikacija između objekata se odvija na sljedeći način : zaposlenik unosi potrebne podatke o vozilu unutar forme za definiranje novog voznog parka, te klikom na gumb „Pohrani“ traži pohranu unesenih podataka unutar baze. Repozitorij voznog parka prima unesene podatke kao ulazne parametre metode "PohraniVozila". Sloj za pristup bazi podataka zatim uspostavlja vezu prema bazi podataka, te mu prosljeđuje podatke. Nakon prosljeđivanja podataka, sloj za pristup bazi podataka vraća poruku o uspješnosti prosljeđivanja podataka repozitoriju voznog parka. Nakon prosljeđivanje poruke o uspješnosti,  sloj za pristup baze podataka zatvara vezu s bazom. Naposljetku se Zaposleniku na Formi za unos vozila voznog parka ispisuje poruka o uspješnosti pohrane, te se osvježava forma za ponovan unos. Dijagram slijeda za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza" moguće je vidjeti na slici ispod (slika 2.).
 
-
 [![Dijagram slijeda na razini dizajna za unos novih vozila](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/ea21b496-e49b-4a4a-833c-7d75a49cd2ff)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/ea21b496-e49b-4a4a-833c-7d75a49cd2ff)
 
+### Dijagram aktivnosti UC1
 
+Proces za slučaj korištenja definiranje vozila voznog parka sastoji se od sljedećih aktivnosti : 
+
+* Zaposlenik traži prikaz forme za unos potrebnih podataka vozila,
+* Sustav prikazuje, odnosno generira potrebnu formu,
+* Sustav omogućuje unos podataka od strane zaposlenika unutar elemente forme,
+* Sustav omogućuje pohranu unesenih podataka,
+* Sustav utvrđuje jesu li svi elementi forme ispravno ispunjeni,
+* Sustav utvrđuje ispravnost tablice vozila,
+* Sustav omogućuje pohranu podataka, te ispisuje poruku o uspješnosti pohrane
+* Sustav osvježuje formu za unos
+
+U konkretan slučaj korištenja uključena su dva sudionika : zaposlenik i sustav e-Bus. Okidač slučaja korištenja je zaposlenik, te je početni čvor postavljen u njegovu domenu odgovornosti. Klikom na gumb za ulazak u formu unutar izbornika, zaposlenik traži prikaz elemenata forme. Navedene akcije definirane su odabirom grafičkog elementa Activity, te se između njih nalaze kontrolne veze (Control Flow).  Zatim je odabran grafički element Action, te se u domenu odgovornosti sustava dodaje aktivnost unutar koje se opisuju koraci koji se poduzimaju kako bi se ispitala ispravnost unesenih podataka unutar elemenata forme. 
+
+Aktivnost provjeriti unos podataka započinje otvaranjem forme za unos novog vozila voznoga parka. Prilikom otvaranja forme, prikazuju se svi njegovi elementi, te se omogućuje unos podataka unutar njih od strane zaposlenika. Nakon unosa podataka od strane zaposlenika, pritiskom na gumb „Pohrani“ započinje provjera unesenih podataka prije same pohrane unutar baze podataka. Sustav provjerava jesu li svi elementi forme u potpunosti popunjeni. Ako određen element forme nije popunjen, tada se aktivnost provjere završava, te se zahtijeva od strane zaposlenika da popuni prazni element. Ako su svi elementi polja popunjeni, tada se detaljnije provjerava ispravnost podataka, odnosno provjerava se ispravnost unesene tablice vozila. Ako su tablice vozila ispravno unesene, odnosno ne postoje postojeće tablice unutar baze podataka, tada se uneseni podaci pohranjuju. Ako unesene tablice nisu isprave, odnosno postoji duplikat unutar baze podataka, tada se prekida aktivnost provjere, te se traži od korisnika modifikaciju unesenih podataka. Na samome posljetku, ako je pohrana uspješno obavljena, tada se osvježava forma za unos podataka i u potpunosti završava aktivnost. Dijagram aktivnosti za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza" moguće je vidjeti na slici ispod (slika 3.).
+
+[![Dijagram aktivnosti na srednjoj razini apstrakcije - unos vozila voznog parka](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/180f9d6c-aa66-4147-b1b7-b6b5151b1f66)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/180f9d6c-aa66-4147-b1b7-b6b5151b1f66)
 
