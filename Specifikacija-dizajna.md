@@ -127,4 +127,33 @@ Alternativni način| (1-2) Kao i standardni proces, (3') Zaposlenik odustaje od 
 
 ## Specifikacija slučaja korištenja "Definiranje vozila voznog parka gradskog prijevoza".
 
-### Detaljna specifikacija slučaja korištenja UC1
+### Detaljna specifikacija UC1
+
+Slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza" omogućuje digitalno upravljanje i praćenje vozila voznoga parka, čime se povećava efikasnost organizacije parka, te pravilno raspoređivanje vozila na linijama. Omogućuje se korisnicima unos potrebnih informacija vezanih uz vozni park, sa mogućnosti brisanja i mijenjanja istih putem definiranih polja za unos. Zaposlenici imaju uvid u popis svih vozila voznoga parka, sa njihovim dodatnim informacijama. Detaljna specifikacija slučaja korištenja "Definiranje vozila voznog parka gradskog prijevoza" je sljedeća : 
+
+Naziv| Opis| 
+-|-
+Naziv| Definiranje vozila voznog parka gradskog prijevoza.
+Kratki opis| Zaposlenici pomoću forme za unos novih vozila voznog parka, unose potrebne podatke o novim vozilima.
+Sudionici| Zaposlenik.
+Okidači| Zaposlenik pristupa formi za unos novih vozila.
+Preduvjet| Zaposlenik je prijavljen unutar aplikacije.
+Stanje sustava nakon uspješnog izvršavanja| Evidentirana su i pohranjena nova vozila voznog parka.
+Iznimke| Nije primjenjivo.
+Stanje sustava nakon pojave iznimke| Nije primjenjivo.
+Standardni proces| (1) Zaposlenik pristupa formi za unos novih vozila voznog parka, (2) Sustav prikazuje elemente forme za unos novih vozila, (3) Zaposlenik unosi podatke unutar elemente forme, (4) Sustav prikazuje unesene podatke, (5) Zaposlenik traži pohranu unesenih podataka novih vozila, (6) Sustav utvrđuje da li je zaposlenik unio sve potrebne podatke, (7) Sustav pohranjuje podatke novih vozila,(8) Sustav osvježava formu za unos podataka novih vozila, (9) Zaposlenik traži uvid o svim vozilima voznog parka, (10) Sustav prikazuje sva postojeća vozila voznog parka, (11) Zaposlenik traži izlaz iz forme za unos novih vozila, (12) Sustav zatvara formu za unos novih vozila.
+Alternativni proces| **A** (1-2) Kao i standardni proces, (3') Zaposlenik mijenja ili briše podatke o novim vozilima, (4-12) Kao i standardni proces.**B** (1-6) Kao i standardni proces, (7') Zaposlenik odustaje od spremanja promjena (8'-13') Sustav zatvara formu za unos novih vozila bez spremanja promjena. **C** (1-5) Kao i standardni proces, (6') Sustav utvrđuje da zaposlenik nije popunio sve elemente forme, (7') Sustav prikazuje poruku pogreške, (6-12) Kao i standardni proces (pod uvjetom pravilnog unosa svih podataka).
+
+### Skice ekrana uključenih u UC1
+
+### Dijagram slijeda UC1
+
+Unutar dijagrama slijeda za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza", sudionik se prikazuje pomoću objekta Zaposlenik, a sustav pomoću objekta VozniParkForm, Repozatorij voznog parka, te sloj za pristup bazi. Forma za unos vozila voznog parka predstavlja sučelje između zaposlenika i sustava, te joj dodjeljujemo stereotip sustava. Repozitorij nastavnika promatra se kao kontrolni element koji upravlja tijekom iteracije i koordinacije drugih objekata koji su uključeni u slučaj korištenja, te mu je dodijeljen stereotip kontrole. Sloj za pristup bazi podataka promatra se kao element koji je odgovoran za komunikaciju s bazom, te joj je dodijeljen stereotip granice, budući da predstavlja granicu prema drugom vanjskom sustavu (bazi podataka). 
+
+Komunikacija između objekata se odvija na sljedeći način : zaposlenik unosi potrebne podatke o vozilu unutar forme za definiranje novog voznog parka, te klikom na gumb „Pohrani“ traži pohranu unesenih podataka unutar baze. Repozitorij voznog parka prima unesene podatke kao ulazne parametre metode "PohraniVozila". Sloj za pristup bazi podataka zatim uspostavlja vezu prema bazi podataka, te mu prosljeđuje podatke. Nakon prosljeđivanja podataka, sloj za pristup bazi podataka vraća poruku o uspješnosti prosljeđivanja podataka repozitoriju voznog parka. Nakon prosljeđivanje poruke o uspješnosti,  sloj za pristup baze podataka zatvara vezu s bazom. Naposljetku se Zaposleniku na Formi za unos vozila voznog parka ispisuje poruka o uspješnosti pohrane, te se osvježava forma za ponovan unos. Dijagram slijeda za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza" moguće je vidjeti na slici ispod (slika 2.).
+
+
+[![Dijagram slijeda na razini dizajna za unos novih vozila](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/ea21b496-e49b-4a4a-833c-7d75a49cd2ff)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/ea21b496-e49b-4a4a-833c-7d75a49cd2ff)
+
+
+
