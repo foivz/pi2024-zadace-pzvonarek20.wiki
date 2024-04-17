@@ -185,11 +185,14 @@ Aktivnost provjeriti unos podataka započinje otvaranjem forme za unos novog voz
 
 ### Dijagram klasa UC1
 
-Dijagram klase je određena vrsta strukturnog dijagrama koji se primjenjuje u modeliranju orijentiranim na objekte koji omogućuju prikaz statičke strukture sustava.  Na samome dijagramu klase za slučaj korištenja „Definiranje vozila voznog parka gradskog prijevoza“ moguće je vidjeti pet različitih klasa : Zaposlenik, VozniParkForma, Repozitorij,VoznogParka, i Vozila. Svaka klasa unutar dijagrama ima definirane, odnosno dodjeljene atribute i metode, dok strelice između klasa označavaju njihove odnose. 
+Dijagram klase je određena vrsta strukturnog dijagrama koji se primjenjuje u modeliranju orijentiranim na objekte koji omogućuju prikaz statičke strukture sustava.  Na samome dijagramu klase za slučaj korištenja „Definiranje vozila voznog parka gradskog prijevoza“ moguće je vidjeti pet različitih klasa : "Osoba", "Zaposlenik", "VozniParkForma", "RepozitorijVoznogParka", i "Vozila". Svaka klasa unutar dijagrama ima definirane, odnosno dodjeljene atribute i metode, dok strelice između klasa označavaju njihove odnose. 
 
-Klasa zaposlenik ima dva atributa : „korime“ i „lozinka“, te definirane metode „PohraniVozilo()“, „IzbrišiVozilo()“ i „PregledSvihVozila()“. Metoda „PohraniVozilo“ omogućava pohranu novog vozila voznog parka gradskog prijevoza od strane zaposlenika, metoda „IzbrišiVozilo“ omogućava brisanje unesenih vozila od strane zaposlenika, te metoda „PregledSvihVozila“ omogućava prikaz liste svih unesenih vozila od strane zaposlenika.
+Klasa "Osoba sastoji se od ukupno tri različita atributa : "id", "ime", i "prezime", te definirane metode "ToString()" koja se koristi za vraćanje tekstualne reprezentacije objekata.
 
-Klasa „VozniParkForma“ predstavlja formu za upravljanje voznim parkom. Sastoji se od 4 definirana atributa „dgvVozilo“ (služi za prikaz vozila), „btnPohrani“ (gumb za pohranu), „btnIzbriši“ (gumb za brisanje) i „btnPregledSvihVozila“ (gumb za pregled svih vozila). Također se sastoji do 3 metode „btnSave()“, „btnDelete()“ i „btnCheckAllVehicles()“. 
+Klasa zaposlenik ima dva atributa : „korime“ i „lozinka“, te definirane metode „PohraniVozilo()“, „IzbrišiVozilo()“ i „PregledSvihVozila()“. Metoda „PohraniVozilo()“ omogućava pohranu novog vozila voznog parka gradskog prijevoza od strane zaposlenika, metoda „IzbrišiVozilo()“ omogućava brisanje unesenih vozila od strane zaposlenika, te metoda „PregledSvihVozila()“ omogućava prikaz liste svih unesenih vozila od strane zaposlenika.
+
+Klasa „VozniParkForma“ predstavlja formu za upravljanje voznim parkom. Sastoji se od većeg broja atributa koji definiraju prikaz same forme za unos podataka od strane korisnika. Navedene atribute moguće je vidjeti na slici ispod (slika 6.). Klasa "VozniParkForm" se također sastoji do 4 metode : "Load()", „btnSave()“, „btnDelete()“ i „btnCheckAllVehicles()“. 
+
 RepozitorijVoznogParka  je klasa repozitorija koja se sastoji od tri metode : „PohraniVozilo()“ (metoda koja omogućuje pohranu vozila), „IzbrišiVozilo()“ (metoda koja omogućuje brisanje vozila) i „PregledSvihVozila()“ (metoda koja omogućava pregled svih postojećih vozila).
 
 SlojZaPristupBazi je klasa koja se sastoji od svije metode :  „SpojiSeNaBazu()“ (omogućuje uspostavljanje veze s bazom podataka) i „zatvoriVezu()“ (zatvaranje veze s bazom podataka).
@@ -198,7 +201,7 @@ Klasa „Vozila“ sastoji se od ukupno 6 različitih atributa koji se koriste z
 
 Vidljivost atributa i metoda označeni su simbolom (+) čime se označava da su metode i atributi javno vidljivi. Samim time nasljeđivanje između klasa prikazana je s pomoću strelica s praznim trokutastim vrhom, čime se definira da jedna klasa nasljeđuje atribute i metode druge klase. Veze između klasa prikazuju se s pomoću strelica, te opisuju kako su klase povezane jedna s drugom. Na primjer, klasa „VozniParkForma“ može biti povezana s klasom „RepozitorijVoznogParka“ kako bi pristupio svim potrebnim podacima o vozilima. Asocijacije između različitih klasa prikazane su s pomoću linija koje povezuju same klase. Definirane linije prikazuju da objekt jedne klase ima određenu vrstu veze s objektom druge klase. Agregacija i kompozicija posebna su vrsta asocijacije koje pokazuju odnos između definiranih klasa. Agregacija je prikazana s pomoću praznog dijamanta, dok je kompozicija prikazana s punim dijamantom. Dijagram klase za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza" moguće je vidjeti na slici ispod (slika 6.).
 
-[![Dijagram klase za unos novog vozila](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/98bff363-ac4d-463a-8827-58a93616aefb)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/98bff363-ac4d-463a-8827-58a93616aefb)
+[![Dijagram klase za unos novog vozilav2](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/8c409a88-6554-4f59-afcf-82e833c929b1)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/8c409a88-6554-4f59-afcf-82e833c929b1)
 
 ## Specifikacija slučaja korištenja "Praćenje broja putnika gradskog prijevoza [UC2]"
 
