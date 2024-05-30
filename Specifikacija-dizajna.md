@@ -162,7 +162,7 @@ Unutar dijagrama slijeda za slučaj korištenja "Definiranje vozila voznog parka
 
 Komunikacija između objekata se odvija na sljedeći način : zaposlenik unosi potrebne podatke o vozilu unutar forme za definiranje novog voznog parka, te klikom na gumb „Pohrani“ traži pohranu unesenih podataka unutar baze. Repozitorij voznog parka prima unesene podatke kao ulazne parametre metode "PohraniVozila". Sloj za pristup bazi podataka zatim uspostavlja vezu prema bazi podataka, te mu prosljeđuje podatke. Nakon prosljeđivanja podataka, sloj za pristup bazi podataka vraća poruku o uspješnosti prosljeđivanja podataka repozitoriju voznog parka. Nakon prosljeđivanje poruke o uspješnosti,  sloj za pristup baze podataka zatvara vezu s bazom. Naposljetku se Zaposleniku na Formi za unos vozila voznog parka ispisuje poruka o uspješnosti pohrane, te se osvježava forma za ponovan unos. Dijagram slijeda za slučaj korištenja "Definiranje vozila voznog parka gradskog prijevoza" moguće je vidjeti na slici ispod (slika 4.).
 
-[![Dijagram slijeda na razini dizajna za unos novih vozila](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/ea21b496-e49b-4a4a-833c-7d75a49cd2ff)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/ea21b496-e49b-4a4a-833c-7d75a49cd2ff)
+[![Dijagram slijeda novi](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/1fdc0fac-ce49-4c13-adb4-2840d315ed2f)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/1fdc0fac-ce49-4c13-adb4-2840d315ed2f)
 
 ### Dijagram aktivnosti UC1
 
