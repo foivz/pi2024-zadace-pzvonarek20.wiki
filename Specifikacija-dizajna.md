@@ -150,11 +150,11 @@ Na sljedećim slikama, moguće je vidjeti skice ekrana, odnosno prikaz samog gra
 
 Na slici ispod (slika 2.) moguće je vidjeti prikaz grafičkog sučelja, odnosno forme za unos novih podataka (vrste vozila) gradskog prijevoza. Zaposlenici organizacije unutar elemenata forme unose potrebne podatke, te klikom na gumb "Pohrani", sami podaci se pohranjuju unutar baze podataka. Klikom na gumb "Izbriši", brišu se navedeni podaci.
 
-[![fz_z02 (1)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/395900f8-5bc6-45b7-b565-acefd1b932f3)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/395900f8-5bc6-45b7-b565-acefd1b932f3)
+[![Prikaz primjera forme novi2](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/4749ee73-96aa-4bd2-b338-29a292f31d7f)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/4749ee73-96aa-4bd2-b338-29a292f31d7f)
 
 Prilikom pritiska na gumb "Pregled svih vozila", otvara se novi prikaz unutar kojega je moguće vidjeti sva vozila koja su definirana od strane zaposlenika, te koja su dio gradskog prijevoza. Samim time se omogućuje zaposleniku uvid u broj unesenih vozila gradskoga prijevoza. Prikaz grafičkog sučelja za prikaz broja vozila gradskog prijevoza moguće je vidjeti na slici ispod (slika 3.).
 
-[![Pregled svih vozila fz_z02](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/76c580a4-ac4e-43a1-8c9a-f02f0881aff3)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/76c580a4-ac4e-43a1-8c9a-f02f0881aff3)
+[![Prikaz primjera forme novi](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/0a8ed35b-0a1b-4c9f-a80b-f92cfbc733e7)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/0a8ed35b-0a1b-4c9f-a80b-f92cfbc733e7)
 
 ### Dijagram slijeda UC1
 
