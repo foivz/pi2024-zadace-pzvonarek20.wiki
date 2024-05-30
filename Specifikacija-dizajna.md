@@ -293,21 +293,30 @@ Navedene klase prethodno su opisane unutar sekcija : dijagram klasa UC1 i dijagr
 
 ## Kompletan model podataka (ERA dijagram)
 
-Sam ERA model prikazuje dio sustava programskog rješenja e-Bus. Prikazani ERA model sastoji se od ukupno 8 tablica (entiteta) koji su opisani definiranim atributima. Samim time, tablica „Zaposlenici“ sastoji se od sljedećih atributa : OIB_zaposlenika, ime_zaposlenika, prezime_zaposlenika, adresa_zaposlenika, spol i kontakt. Tablica „Korisnički_račun“ koristi se za praćenje i označavanje korisničkih računa zaposlenika, gdje se tablica sastoji od sljedećih atributa : ID_kor_racima, korime i  lozinka. Tablica „Vozila“ koristi se za praćenje i definiranje novih vozila voznog parka, te se sastoji od sljedećih atributa : ID_vozila, vrsta_vozila, tablica_vozila, namjena_koristenja i detaljne_informacije. Tablica „Vozni_red“ koristi se za praćenje i definiranje voznih redova, na temelju kojih se prati broj putnika gradskog prijevoza. Sama tablica sastoji se od sljedećih atributa : ID_voznog_reda, naziv_voznog_reda, ucestalost_prolaza. 
+Sam ERA model prikazuje dio sustava programskog rješenja e-Bus. Prikazani ERA model sastoji se od ukupno 9 tablica (entiteta) koji su opisani definiranim atributima. Samim time, tablica „Zaposlenici“ sastoji se od sljedećih atributa : Id_zaposlenika, ime_zaposlenika, prezime_zaposlenika, korime i lozinka. Tablica „Vozila“ koristi se za praćenje i definiranje novih vozila voznog parka, te se sastoji od sljedećih atributa : Id_vozila, model_vozila, tablica_vozila, namjena_vozila i detaljne_informacije. Tablica "Vrste_vozila" koristi se za definiranje raznih vrsta dozila, te se sastoji od sljedećih atributa : Id_vrste_vozila, naziv_vrste_vozila i opis_vrste_vozila. Tablica „Vozni_red“ koristi se za praćenje i definiranje voznih redova, na temelju kojih se prati broj putnika gradskog prijevoza. Sama tablica sastoji se od sljedećih atributa : ID_voznog_reda, naziv_voznog_reda i ucestalost_prolaza. 
 
-Tablica „Broj putnika“ omogućava zapis, te prikaz broja putnika ovisno o definiranim parametrima. Sama tablica sastoji se od sljedećih atributa : ID_popisa, naziv_popisa, broj_putnika i datum_pregleda. Tablice „Vozna_linija“, „Stanica“ i „Vrsta_stanice“ popratne su tablice, odnosno one su definirane iz potrebe korištenja testnih podataka, kako bi se ostali (odabrani dijelovi Use Case dijagrama) mogli provesti. Samim time, tablica „Vozna linija“ koristi se za praćenje i definiranje voznih linija od strane zaposlenika, i sastoji se od sljedećih atributa :  : ID_vozne_linije, naziv_vozne_linije, adresa_polazista i adresa_odredista. Tablica „Stanica“ koristi se za definiranje i praćenje broja potrebnih stanica, te se samim time sastoji od sljedećih tributa : ID_stanice, adresa_stanice, mjesto_stanice, naziv_stanice i oznaka_stanice. Tablica „Vrsta_stanice“ koristi se za praćenje i definiranje vrsta stanica, te se sastoji od sljedećih atributa : ID_vrste_stanice, naziv_vrste i opis_vrste. Kompletan ERA model programskog rješenja "e-Bus" moguće je vidjeti na slici ispod (slika 13.).
+Tablica „Broj putnika“ omogućava zapis, te prikaz broja putnika ovisno o definiranim parametrima. Sama tablica sastoji se od sljedećih atributa : ID_popisa, naziv_popisa, broj_putnika i datum_pregleda. Tablice „Vozna_linija“, „Stanica“ i „Vrsta_stanice“ popratne su tablice, odnosno one su definirane iz potrebe korištenja testnih podataka, kako bi se ostali (odabrani dijelovi Use Case dijagrama) mogli provesti. Samim time, tablica „Vozna linija“ koristi se za praćenje i definiranje voznih linija od strane zaposlenika, i sastoji se od sljedećih atributa :  : ID_vozne_linije, naziv_vozne_linije, adresa_polazista i adresa_odredista. Tablica "Linija_stanica" koristi se kao slabi entitet prilikom povezivanja entiteta vezom više-više. Samim time tablica se sastoji od primarnih ključeva tablica, te dodatnog atributa redoslijed. Tablica „Stanica“ koristi se za definiranje i praćenje broja potrebnih stanica, te se samim time sastoji od sljedećih tributa : ID_stanice, adresa_stanice, mjesto_stanice, naziv_stanice i oznaka_stanice. Tablica „Vrsta_stanice“ koristi se za praćenje i definiranje vrsta stanica, te se sastoji od sljedećih atributa : ID_vrste_stanice, naziv_vrste i opis_vrste. Kompletan ERA model programskog rješenja "e-Bus" moguće je vidjeti na slici ispod (slika 13.).
 
-[![ERA model](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/be21128e-0fe0-4c0b-8faa-2b60b3e80c4e)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/be21128e-0fe0-4c0b-8faa-2b60b3e80c4e)
+[![ERA novi](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/8c9dddbd-2e04-4ecc-9317-2c9c3e6bd2f1)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/8c9dddbd-2e04-4ecc-9317-2c9c3e6bd2f1)
 
 Prevođenjem kreiranog ERA modela, dobivena je relacijska shema koja je definirana programsko rješenje e-Bus. Primarni ključevi prikazani su podebljanim slovima, dok su vanjski ključevi prikazani s pomoću kosog teksta. Relacijska shema na temelju definiranog EVA modela je sljedeća : 
 
-* Korisnički račun (**ID_kor_racuna**, korime, lozinka, _OIB_zaposlenika_),
-* Zaposlenici (**OIB_zaposlenika**, ime_zaposlenika, prezime_zaposlenika, adresa, spol, kontakt),
-* Vozila (**ID_vozila**, vrsta_vozila, tablica_vozila, namjena_korištenja, detaljne_informacije, _OIB_zaposlenika_),
+* Zaposlenici (**Id_zaposlenika**, ime_zaposlenika, prezime_zaposlenika, korime, lozinka),
+* Vozila (**ID_vozila**, model_vozila, tablica_vozila, namjena_vozila, detaljne_informacije, _Id_zaposlenika__, _Id_vrste_vozila_),
+* Vrste vozila (**Id_vrste_vozila**, naziv_vrste_vozila, opis_vrste_vozila),
 * Vozni red (**ID_voznog_reda**, naziv_voznog_reda, učestalost_prolaza, _ID_vozne_linije, ID_vozila_),
 * Broj putnika (**ID_popisa**, naziv_popisa, datum_pregleda, broj_putnika, _ID_voznog_reda_),
-* Vozna linija (**ID_vozne_linije**, naziv_vozne_linije, adresa_polazista, adresa_odredista, _ID_stanice_),
+* Vozna linija (**ID_vozne_linije**, naziv_vozne_linije, adresa_polazista, adresa_odredista, redoslijed),
+* Linija stanica (**ID_vozne_linije**, **ID_stanice**, redoslijed),
 * Stanica (**ID_stanice**, adresa_stanice, mjesto_stanice, naziv_stanice, oznaka_stanice, _ID_vrste_stanice_),
 * Vrsta stanice (**ID_vrste_stanice**, naziv_vrste_stanice, opis_stanice).
 
- 
+Za implementaciju funkcionalnosti unosa novog vozila, ERA model je sljedeći : 
+
+[![ERA novi2](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/ff0833c4-0f67-45dc-8000-e7f8bd3a1d59)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/ff0833c4-0f67-45dc-8000-e7f8bd3a1d59)
+
+Samim time, relacijska shema navedenog ERA modela je sljedeća : 
+
+* Zaposlenici (**Id_zaposlenika**, ime_zaposlenika, prezime_zaposlenika, korime, lozinka),
+* Vozila (**ID_vozila**, model_vozila, tablica_vozila, namjena_vozila, detaljne_informacije, _Id_zaposlenika__, _Id_vrste_vozila_),
+* Vrste vozila (**Id_vrste_vozila**, naziv_vrste_vozila, opis_vrste_vozila),
