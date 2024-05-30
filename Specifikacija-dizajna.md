@@ -289,7 +289,7 @@ Na temelju definiranih dijagrama klasa, kreiran je kompletan dijagram klasa na k
 
 Navedene klase prethodno su opisane unutar sekcija : dijagram klasa UC1 i dijagram klasa UC2. Kompletan dijagram klasa moguće je vidjeti na slici ispod (slika 12.).
 
-[![Kompletan dijagram klasav3](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/9d65ca28-b430-4d56-b915-d985ad52522b)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/9d65ca28-b430-4d56-b915-d985ad52522b)
+[![Kompletan dijagram klasa novi](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/14bee2fa-8ec4-47bd-9f7f-926c74f1ce21)](https://github.com/foivz/pi2024-zadace-pzvonarek20/assets/162346923/14bee2fa-8ec4-47bd-9f7f-926c74f1ce21)
 
 ## Kompletan model podataka (ERA dijagram)
 
